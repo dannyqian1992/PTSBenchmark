@@ -1,0 +1,97 @@
+{
+  "T+96": {
+    "name": {
+      "en": "Day-ahead load curve forecasting",
+      "zh-CN": "日前负荷曲线预测"
+    },
+    "target": {
+      "en": "96-point load curve for the following day",
+      "zh-CN": "次日96点负荷曲线"
+    },
+    "granularity": "15min",
+    "issue_days": 775,
+    "samples_per_model": 6975,
+    "evaluation_points_per_model": 669600,
+    "regions": 9,
+    "platform_history_input": {
+      "en": "365 days × 96 points through the issue date, totaling 35,040 points",
+      "zh-CN": "截至开展日365天×96点，共35040点"
+    },
+    "training_cutoffs": [
+      "20240101",
+      "20250101",
+      "20260101"
+    ],
+    "results": "results/2026-12/t96.csv",
+    "granularity_label": {
+      "en": "15 minutes",
+      "zh-CN": "15分钟"
+    }
+  },
+  "D+7": {
+    "name": {
+      "en": "Week-ahead daily electricity forecasting",
+      "zh-CN": "周前日电量预测"
+    },
+    "target": {
+      "en": "Daily electricity for the next 7 days",
+      "zh-CN": "未来7天逐日电量"
+    },
+    "granularity": "day",
+    "issue_days": 2359,
+    "samples_per_model": 21231,
+    "evaluation_points_per_model": 148617,
+    "regions": 9,
+    "platform_history_input": {
+      "en": "Daily values covering 365 days through the issue date",
+      "zh-CN": "截至开展日365天逐日值"
+    },
+    "training_cutoffs": [
+      "20200101",
+      "20210101",
+      "20220101",
+      "20230101",
+      "20240101",
+      "20250101",
+      "20260101"
+    ],
+    "results": "results/2026-12/d7.csv",
+    "granularity_label": {
+      "en": "Day",
+      "zh-CN": "日"
+    }
+  },
+  "D+40": {
+    "name": {
+      "en": "Month-ahead daily electricity forecasting",
+      "zh-CN": "月度日电量预测"
+    },
+    "target": {
+      "en": "Daily electricity for the next 40 days",
+      "zh-CN": "未来40天逐日电量"
+    },
+    "granularity": "day",
+    "issue_days": 2326,
+    "samples_per_model": 20934,
+    "evaluation_points_per_model": 837360,
+    "regions": 9,
+    "platform_history_input": {
+      "en": "Daily values covering 365 days through the issue date",
+      "zh-CN": "截至开展日365天逐日值"
+    },
+    "training_cutoffs": [
+      "20200101",
+      "20210101",
+      "20220101",
+      "20230101",
+      "20240101",
+      "20250101",
+      "20260101"
+    ],
+    "results": "results/2026-12/d40.csv",
+    "granularity_label": {
+      "en": "Day",
+      "zh-CN": "日"
+    }
+  }
+}

@@ -1,0 +1,776 @@
+{
+  "schema_version": "1.0",
+  "eval_version_id": "PTSB-TimesNet-DAY-v1",
+  "architecture": "TimesNet",
+  "data_form": "day_point",
+  "availability": "controlled",
+  "expected_file_count": 63,
+  "verified_file_count": 63,
+  "segments": [
+    {
+      "train_end": "20200101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2020/TimesNet_R01.pt",
+          "bytes": 38848504,
+          "sha256": "584748f5d58158c32faaecca01282214965d362f5ac00d0c960cb7ea39b41dab",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2020/TimesNet_R02.pt",
+          "bytes": 38848504,
+          "sha256": "4d3a4d11c841eb3a7a239ccab71a318b3e6aab740bf531d8edded4ef9b97635b",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2020/TimesNet_R03.pt",
+          "bytes": 38848504,
+          "sha256": "4f2c1770c637f241a0c2246a20320dc4d2c22fe4db886c7743fa223e20395aae",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2020/TimesNet_R04.pt",
+          "bytes": 38848504,
+          "sha256": "4b831610219e7b50d3ffd2a9b70aace50d05d1b757b6ec44b55953aba510a3e7",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2020/TimesNet_R05.pt",
+          "bytes": 38848504,
+          "sha256": "dced058e4bf06f29b9ed5dabd9507ae03fd89eee03fd63be9fa0dfb78c0b75d8",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2020/TimesNet_R06.pt",
+          "bytes": 38848504,
+          "sha256": "54dc8f3a70118dd9259b2bee620623c8e93ba53a47215cc6509d0829dfdf4438",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2020/TimesNet_R07.pt",
+          "bytes": 38848504,
+          "sha256": "223ce28cb53dd538a2913aac827fbb4c1d4428bd666baa91a8273ae1b57cc170",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2020/TimesNet_R08.pt",
+          "bytes": 38848504,
+          "sha256": "7f4d572428d97ff7bad698aaa590bfa75733954c3c20264de9e2f7a64010a6d1",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2020/TimesNet_R09.pt",
+          "bytes": 38848504,
+          "sha256": "ef0cb2be3e7b92a8b415d47d7b3e4c090cc3d8c03f4fedda1fba62e79ae3176c",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20210101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2021/TimesNet_R01.pt",
+          "bytes": 38848504,
+          "sha256": "20c5517a773ecee6f0db1749e7d7163b7ccae0b54b8fbd399b0cf18f8afaba5d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2021/TimesNet_R02.pt",
+          "bytes": 38848504,
+          "sha256": "d4af5dd9f4ba38486df7c6b36da83a1557e8bc4200e23cd1c48e4bdfd1460690",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2021/TimesNet_R03.pt",
+          "bytes": 38848504,
+          "sha256": "327aa1a2de610458183fb4aed337fb5986c01f66fd228de0948e8624bcf65d41",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2021/TimesNet_R04.pt",
+          "bytes": 38848504,
+          "sha256": "06c160a387bc6ade1c08cff5813a69bb326d2ff677855cc44a2bd061f12a94c9",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2021/TimesNet_R05.pt",
+          "bytes": 38848504,
+          "sha256": "b270fa110fba5ace72c3ed159d4bffd5743eb2862e233ea4aa16183e06c7c593",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2021/TimesNet_R06.pt",
+          "bytes": 38848504,
+          "sha256": "aa7f5b482a48a4dcb04a1cc2413c70abfa302d3256a85f00730210d0d7d75101",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2021/TimesNet_R07.pt",
+          "bytes": 38848504,
+          "sha256": "297b10de816ef1703c8626283085d99198e41aadc06daa51eeddfad8556c0519",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2021/TimesNet_R08.pt",
+          "bytes": 38848504,
+          "sha256": "966d9fb3db5572e36e14e1c6476bbcca9d9ebd856a1064aa23e2f809c71cc4ca",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2021/TimesNet_R09.pt",
+          "bytes": 38848504,
+          "sha256": "0b42b9c4e6b9063da397768bbc00554d0f9944a257baa648f62ab812b6c0f81e",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20220101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2022/TimesNet_R01.pt",
+          "bytes": 38848504,
+          "sha256": "449fe7cad6fb6e9b6deccbb88cebce3de4c104e29e903fa6393440e0fe0d2293",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2022/TimesNet_R02.pt",
+          "bytes": 38848504,
+          "sha256": "e24e8c74b7e481d1af7f74519b34eff3fb67e43f93c492e2b27149cbdef0d1d2",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2022/TimesNet_R03.pt",
+          "bytes": 38848504,
+          "sha256": "c93c4ec4cb741edc8289a1b3e5586537a965a77d8ba7b8ba20b2d558f9ce77dc",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2022/TimesNet_R04.pt",
+          "bytes": 38848504,
+          "sha256": "c7f6d3ea7cb65e32c1b23c2b1cf6702e1b1592ac76e942aed8784c874d233bee",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2022/TimesNet_R05.pt",
+          "bytes": 38848504,
+          "sha256": "4286826027199331813b0e4ae13327e566f00614aa110f8bb6adf934a795559d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2022/TimesNet_R06.pt",
+          "bytes": 38848504,
+          "sha256": "b564d5abf6471d28600da9039f356762c52bddfc78b5bed8be6e9b560068e0d2",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2022/TimesNet_R07.pt",
+          "bytes": 38848504,
+          "sha256": "28d2b874333377260780bc65c6ebd35534a6e65fd1c2fc6908e63c8fea60eeb2",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2022/TimesNet_R08.pt",
+          "bytes": 38848504,
+          "sha256": "9cc18e4df95ba7d961c554541d9d773cde577db9161549599890959e648d0d60",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2022/TimesNet_R09.pt",
+          "bytes": 38848504,
+          "sha256": "79d1c0c9bfe9cfd50aea04caca4708112854a82928d7657ac5fbc62b3206a641",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20230101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2023/TimesNet_R01.pt",
+          "bytes": 38848504,
+          "sha256": "ea4055e94d262faa64369a135b089c269028b40e6346ce9ad2c8bc05669e85d7",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2023/TimesNet_R02.pt",
+          "bytes": 38848504,
+          "sha256": "8437f739548e37cc9349e54856b5ea1b9705ebad4b0d9bc11f8553777276230e",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2023/TimesNet_R03.pt",
+          "bytes": 38848504,
+          "sha256": "1da1c56359dbf7ceb40253360d90c976746333b770c74c1769f6bac3c388bc27",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2023/TimesNet_R04.pt",
+          "bytes": 38848504,
+          "sha256": "4de2a86de22618f51d1ecfe9141230097af7490f10f94bec27959cb8e1e2b13b",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2023/TimesNet_R05.pt",
+          "bytes": 38848504,
+          "sha256": "3a7650a3e2e80bc2e7dc669955920ebe49074d914538711a22a5ca121a5a0ea7",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2023/TimesNet_R06.pt",
+          "bytes": 38848504,
+          "sha256": "1afb302f1c8ca20799720258075fe2c2d518645610567db36f135330187983e5",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2023/TimesNet_R07.pt",
+          "bytes": 38848504,
+          "sha256": "a7309ede76d354e86b1c5b1e095f4683126dbba5cce02fa7936b8a806e5a3b41",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2023/TimesNet_R08.pt",
+          "bytes": 38848504,
+          "sha256": "cf653599503ce407b2e06fdb204d4ce6c1a8b675a0bf1c4f5bd311ead0929fc2",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2023/TimesNet_R09.pt",
+          "bytes": 38848504,
+          "sha256": "03764a7534cc1a962314a69630323dd042d753f3fc6809dc46c5c3f449ca5909",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20240101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2024/TimesNet_R01.pt",
+          "bytes": 38848504,
+          "sha256": "925e6bc24a3f7c0ba24c14f3ebe53f6943909ffd46a8353d11d7beb1b0bb6eb5",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2024/TimesNet_R02.pt",
+          "bytes": 38848504,
+          "sha256": "efbab95b9b2276a38262b9674d90e8bedc134a4aa9337f595343cd83b512fd18",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2024/TimesNet_R03.pt",
+          "bytes": 38848504,
+          "sha256": "737dd1832db63fabb6b07bae18ea551d920c9e2badecc1c990a42ad008db8b99",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2024/TimesNet_R04.pt",
+          "bytes": 38848504,
+          "sha256": "e8571b22c47d9cfc4e45cc5363bca5cb4339d49214915ee7f175c1ef270005ec",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2024/TimesNet_R05.pt",
+          "bytes": 38848504,
+          "sha256": "5c580537507712a5d62e73c9434890d8114c3a41890ca3310700a16fc7e61a50",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2024/TimesNet_R06.pt",
+          "bytes": 38848504,
+          "sha256": "77d00f7c4377669e75786ee7c0a928d99db93d5d4805dea5babf6fa2bfebdeb3",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2024/TimesNet_R07.pt",
+          "bytes": 38848504,
+          "sha256": "bf4dc5018dc756d25f7cb019f746301d554f6c20f59d7c9e5d29492f21507879",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2024/TimesNet_R08.pt",
+          "bytes": 38848504,
+          "sha256": "7979988e7a31787beaafbd5460ebf45e9bea95cb1884661283345678b8120c4f",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2024/TimesNet_R09.pt",
+          "bytes": 38848504,
+          "sha256": "793de1665e2cf5f8d970df1ef4aad6afbeb63e49c251241e0d56b2171658bd47",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20250101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2025/TimesNet_R01.pt",
+          "bytes": 38848504,
+          "sha256": "4165c69d5418375723ea71cefecee48f1d026ce3849cecc1b520aa43f9faaa93",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2025/TimesNet_R02.pt",
+          "bytes": 38848504,
+          "sha256": "31062ef65f507772e316a440b8120571183ca17c78fea743c5574433a6e7695b",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2025/TimesNet_R03.pt",
+          "bytes": 38848504,
+          "sha256": "10196eed316121d36f7a90d4f16ad39efd9a77bc1a20754711b318d05ae7ba11",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2025/TimesNet_R04.pt",
+          "bytes": 38848504,
+          "sha256": "223ea2373fffd3537e1b0944ede45cacca63e8f6b041b714e4d2664befc2f759",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2025/TimesNet_R05.pt",
+          "bytes": 38848504,
+          "sha256": "dd65df0f45cb3570bec8d4fb39edf049c084a1c834a2d2f3dd9da46c91d5bd0d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2025/TimesNet_R06.pt",
+          "bytes": 38848504,
+          "sha256": "99a9365fbfc780a68143c914db11590d0bae79ff7ad369726eff8cf7cffde1f3",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2025/TimesNet_R07.pt",
+          "bytes": 38848504,
+          "sha256": "48fd25168524438a65b1db06f08771e10fb5c3de620362a0bfaa766f7d0106d3",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2025/TimesNet_R08.pt",
+          "bytes": 38848504,
+          "sha256": "01a11d32d1f6e4312ca155278e7fc0e0bba922f87def47004a47ab46f76f3da2",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2025/TimesNet_R09.pt",
+          "bytes": 38848504,
+          "sha256": "54744fe51b33a8ddd700a99b696971efeedfd28193449ccf11a9f692a7fa6377",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20260101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2026/TimesNet_R01.pt",
+          "bytes": 38848504,
+          "sha256": "c17be8cb9a1c83eadb91e970d7f2f793aa5cd3dfa3980ca7b0918a3e81806eb7",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2026/TimesNet_R02.pt",
+          "bytes": 38848504,
+          "sha256": "5e172af40567612f7100ad53d8633a93766a8ecac578f7d2de3dd821674c12ae",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2026/TimesNet_R03.pt",
+          "bytes": 38848504,
+          "sha256": "00b32f58ace7dd4539387faca729b6df6dfebb55c9eb23acf905c6a840d52a36",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2026/TimesNet_R04.pt",
+          "bytes": 38848504,
+          "sha256": "1bd8f4244855acb8f11c68edcf1308c043b4b940bc5d3d58f066c296f09696bb",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2026/TimesNet_R05.pt",
+          "bytes": 38848504,
+          "sha256": "a23b7cb056975b18d7aef081fe801083f2e783df011707e0caf092f8a4d45968",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2026/TimesNet_R06.pt",
+          "bytes": 38848504,
+          "sha256": "4c507981642b3dd1583976f45b01f659f237a950bc1ce7bc3d2d05fa2d456519",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2026/TimesNet_R07.pt",
+          "bytes": 38848504,
+          "sha256": "46355ca8d6a5b028f70e9ac51e54592e39bf37d9aabfc2222e94fbfb5cdaa1f7",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2026/TimesNet_R08.pt",
+          "bytes": 38848504,
+          "sha256": "84cacffb4b0f11cfeaa29a25381d688ac1b9fa4a20914a3f231f642fc14dcc05",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2026/TimesNet_R09.pt",
+          "bytes": 38848504,
+          "sha256": "e8fd21793c57d3bcacc89fda892ccb9a96d73958b426e8a52b64b57e282fcf2a",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    }
+  ],
+  "anonymization": {
+    "region_identifiers": "pseudonymized",
+    "file_paths": "public_aliases",
+    "actual_identifiers": "controlled",
+    "label": {
+      "en": "Region identifiers and file paths are public aliases; actual identifiers are retained under controlled access.",
+      "zh-CN": "地区标识与文件路径为公开别名，真实标识受控保存。"
+    }
+  },
+  "artifact_region_count": 9,
+  "leaderboard_region_count": 9,
+  "non_scored_artifact_count": 0,
+  "artifact_scope_label": {
+    "en": "Only artifacts for the nine leaderboard regions are listed.",
+    "zh-CN": "仅列出9个榜单参评地区的权重工件。"
+  }
+}

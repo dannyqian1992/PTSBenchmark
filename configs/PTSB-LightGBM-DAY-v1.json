@@ -1,0 +1,43 @@
+{
+  "eval_version_id": "PTSB-LightGBM-DAY-v1",
+  "display_name": "PTSB-LightGBM-DAY-v1",
+  "architecture": "LightGBM",
+  "category": "machine_learning",
+  "parameter_count": "—",
+  "covariate_mode": "none",
+  "covariates": "none",
+  "data_form": "day_point",
+  "tasks": [
+    "D+7",
+    "D+40"
+  ],
+  "training_paradigm": "online_fit",
+  "training_paradigm_label": {
+    "en": "Per-issue-date fitting",
+    "zh-CN": "逐期现场拟合"
+  },
+  "key_config": {
+    "en": "300 trees · depth 8 · full historical input",
+    "zh-CN": "300树·深8·全量历史输入"
+  },
+  "implementation": {
+    "type": "online_fit",
+    "library": "lightgbm",
+    "version": "3.3.5",
+    "weights_public": false
+  },
+  "model_card": {
+    "en": "model_cards/PTSB-LightGBM-DAY-v1.md",
+    "zh-CN": "model_cards/PTSB-LightGBM-DAY-v1.zh-CN.md"
+  },
+  "config": "configs/PTSB-LightGBM-DAY-v1.json",
+  "weights_disclosure": "controlled",
+  "category_label": {
+    "en": "Machine learning",
+    "zh-CN": "机器学习"
+  },
+  "covariates_label": {
+    "en": "None",
+    "zh-CN": "无"
+  }
+}

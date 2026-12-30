@@ -1,0 +1,52 @@
+{
+  "sample_unit": "region_issue_date",
+  "aggregation": "equal_sample_mean",
+  "excluded_points": [
+    "zero_actual",
+    "missing_actual"
+  ],
+  "failure_rule": "zero_accuracy_for_failed_sample",
+  "primary_metric": {
+    "name": "accuracy",
+    "point_formula": "max(0, 1 - abs(predict - actual) / abs(actual))",
+    "sample_formula": {
+      "en": "Arithmetic mean of valid evaluation points within each sample",
+      "zh-CN": "样本内有效评价点算术平均"
+    },
+    "leaderboard_formula": {
+      "en": "Arithmetic mean over all samples",
+      "zh-CN": "全部样本算术平均"
+    }
+  },
+  "auxiliary_metrics": {
+    "MAE": "mean_i((1/n_i) * sum_t(abs(predict_it - actual_it)))",
+    "RMSE": "mean_i(sqrt((1/n_i) * sum_t((predict_it - actual_it)^2)))",
+    "weighted_accuracy": "sum_region(avg_actual_region * accuracy_region) / sum_region(avg_actual_region)"
+  },
+  "sample_unit_label": {
+    "en": "Region × issue date",
+    "zh-CN": "地区×开展日"
+  },
+  "aggregation_label": {
+    "en": "Equal-weighted average across samples",
+    "zh-CN": "样本等权平均"
+  },
+  "excluded_points_label": {
+    "en": "Points with zero or missing ground truth",
+    "zh-CN": "真实值为0或缺失的点"
+  },
+  "failure_rule_label": {
+    "en": "Accuracy for a failed sample is counted as zero in the average",
+    "zh-CN": "调用失败样本准确率按0分计入平均"
+  },
+  "accuracy_sample_scope": "all_samples_including_failures",
+  "accuracy_sample_scope_label": {
+    "en": "All samples, including failed responses",
+    "zh-CN": "全部样本，包括作答失败样本"
+  },
+  "error_metric_sample_scope": "samples_with_valid_prediction_pairs",
+  "error_metric_sample_scope_label": {
+    "en": "Samples with valid prediction–ground-truth pairs",
+    "zh-CN": "具有有效预测—真实值点对的样本"
+  }
+}

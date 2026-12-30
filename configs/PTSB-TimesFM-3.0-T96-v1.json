@@ -1,0 +1,42 @@
+{
+  "eval_version_id": "PTSB-TimesFM-3.0-T96-v1",
+  "display_name": "TimesFM-3.0",
+  "architecture": "TimesFM-3.0",
+  "category": "time_series_foundation_model",
+  "parameter_count": "330M",
+  "covariate_mode": "none",
+  "covariates": "none",
+  "data_form": "day_curve",
+  "tasks": [
+    "T+96"
+  ],
+  "training_paradigm": "zero_shot",
+  "training_paradigm_label": {
+    "en": "Zero-shot inference",
+    "zh-CN": "零样本推理"
+  },
+  "key_config": {
+    "en": "Public pretrained weights · 2,048 input points used",
+    "zh-CN": "公开预训练权重·实际用2048点"
+  },
+  "implementation": {
+    "type": "public_pretrained",
+    "repository": "https://huggingface.co/google/timesfm-3.0-pytorch",
+    "revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+    "weights_public": true
+  },
+  "model_card": {
+    "en": "model_cards/PTSB-TimesFM-3.0-T96-v1.md",
+    "zh-CN": "model_cards/PTSB-TimesFM-3.0-T96-v1.zh-CN.md"
+  },
+  "config": "configs/PTSB-TimesFM-3.0-T96-v1.json",
+  "weights_disclosure": "public",
+  "category_label": {
+    "en": "Time series foundation model",
+    "zh-CN": "时序基础模型"
+  },
+  "covariates_label": {
+    "en": "None",
+    "zh-CN": "无"
+  }
+}

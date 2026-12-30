@@ -1,0 +1,42 @@
+{
+  "eval_version_id": "PTSB-Prophet-T96-v1",
+  "display_name": "PTSB-Prophet-T96-v1",
+  "architecture": "Prophet",
+  "category": "statistical_model",
+  "parameter_count": "—",
+  "covariate_mode": "none",
+  "covariates": "none",
+  "data_form": "day_curve",
+  "tasks": [
+    "T+96"
+  ],
+  "training_paradigm": "online_fit",
+  "training_paradigm_label": {
+    "en": "Per-issue-date fitting",
+    "zh-CN": "逐期现场拟合"
+  },
+  "key_config": {
+    "en": "Yearly/weekly/daily seasonality · full historical input (365 days × 96 points)",
+    "zh-CN": "年/周/日季节性·全量历史输入（365天×96点）"
+  },
+  "implementation": {
+    "type": "online_fit",
+    "library": "prophet",
+    "version": "1.5.0",
+    "weights_public": false
+  },
+  "model_card": {
+    "en": "model_cards/PTSB-Prophet-T96-v1.md",
+    "zh-CN": "model_cards/PTSB-Prophet-T96-v1.zh-CN.md"
+  },
+  "config": "configs/PTSB-Prophet-T96-v1.json",
+  "weights_disclosure": "controlled",
+  "category_label": {
+    "en": "Statistical model",
+    "zh-CN": "统计模型"
+  },
+  "covariates_label": {
+    "en": "None",
+    "zh-CN": "无"
+  }
+}

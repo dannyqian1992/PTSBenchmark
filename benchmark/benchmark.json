@@ -1,0 +1,19 @@
+{
+  "name": "PTSBenchmark",
+  "full_name": "Power Time Series Benchmark",
+  "release_version": "v1.0.0",
+  "release_status": "current",
+  "tasks": [
+    "T+96",
+    "D+7",
+    "D+40"
+  ],
+  "model_version_count": 49,
+  "leaderboard_entry_count": 75,
+  "data_availability": "controlled",
+  "pretrained_weights_availability": "public",
+  "benchmark_trained_weights_availability": "controlled",
+  "point_level_results_availability": "controlled",
+  "results_index": "results/README.md",
+  "current_evaluation": "2026-12"
+}

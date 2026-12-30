@@ -1,0 +1,44 @@
+{
+  "eval_version_id": "PTSB-ARIMA-DAY-v1",
+  "display_name": "PTSB-ARIMA-DAY-v1",
+  "architecture": "ARIMA",
+  "category": "statistical_model",
+  "parameter_count": "—",
+  "covariate_mode": "none",
+  "covariates": "none",
+  "data_form": "day_point",
+  "tasks": [
+    "D+7",
+    "D+40",
+    "T+96"
+  ],
+  "training_paradigm": "online_fit",
+  "training_paradigm_label": {
+    "en": "Per-issue-date fitting",
+    "zh-CN": "逐期现场拟合"
+  },
+  "key_config": {
+    "en": "Fixed order (2,1,2) · full historical input",
+    "zh-CN": "固定阶数(2,1,2)·全量历史输入"
+  },
+  "implementation": {
+    "type": "online_fit",
+    "library": "statsmodels",
+    "version": "0.14.6",
+    "weights_public": false
+  },
+  "model_card": {
+    "en": "model_cards/PTSB-ARIMA-DAY-v1.md",
+    "zh-CN": "model_cards/PTSB-ARIMA-DAY-v1.zh-CN.md"
+  },
+  "config": "configs/PTSB-ARIMA-DAY-v1.json",
+  "weights_disclosure": "controlled",
+  "category_label": {
+    "en": "Statistical model",
+    "zh-CN": "统计模型"
+  },
+  "covariates_label": {
+    "en": "None",
+    "zh-CN": "无"
+  }
+}

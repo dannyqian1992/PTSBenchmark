@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "code_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+  "upstream_repository": "https://github.com/thuml/Time-Series-Library",
+  "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+  "code_file_count": 88,
+  "files": {
+    "TSLib/data_provider/__init__.py": {
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "TSLib/data_provider/data_factory.py": {
+      "bytes": 2631,
+      "sha256": "8034b4a9b624d358e0a33fe584b3575c9b61c8aff6ee30537a865a126b63ad9a"
+    },
+    "TSLib/data_provider/data_loader.py": {
+      "bytes": 36439,
+      "sha256": "3fcf59f01f1889a9d9436964ba0d1190e61453f82819049f85d2a58b4cae508f"
+    },
+    "TSLib/data_provider/m4.py": {
+      "bytes": 5260,
+      "sha256": "88cb5d523690142f4a3d68fbc92d783bb41fc1034f63849ba85c4fb3268dfad0"
+    },
+    "TSLib/data_provider/uea.py": {
+      "bytes": 5036,
+      "sha256": "49e011c8119fa791296dd930a688c075d05a1c13e2f37e06495e569521eb348e"
+    },
+    "TSLib/exp/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "TSLib/exp/exp_anomaly_detection.py": {
+      "bytes": 7805,
+      "sha256": "c7d85b45256fb6dbd7edb6ad76d09aa8be2306a0175036aa8d7804b5dbe4d1bc"
+    },
+    "TSLib/exp/exp_basic.py": {
+      "bytes": 3552,
+      "sha256": "694ac20676eab3c1a3778b972b503950887d7198db938bc40a58b4c74b00bdee"
+    },
+    "TSLib/exp/exp_classification.py": {
+      "bytes": 7456,
+      "sha256": "06f998de716b5920b549a0195bd4fe67e00e2438338c0699ce508932ca44d94b"
+    },
+    "TSLib/exp/exp_imputation.py": {
+      "bytes": 8631,
+      "sha256": "4c09815f1c38bd71bc0cb1308e4582e0f2afd6b355caae1113bae40c67861c77"
+    },
+    "TSLib/exp/exp_long_term_forecasting.py": {
+      "bytes": 11442,
+      "sha256": "0413d8670d75ae53e0a3950a9ff4c7192f1cb52c57c18c84dfeca60654f548f2"
+    },
+    "TSLib/exp/exp_short_term_forecasting.py": {
+      "bytes": 10325,
+      "sha256": "361fa90441e6076ea37a83f044273ea326ce486d357cd93b72d67d9e363af33f"
+    },
+    "TSLib/exp/exp_zero_shot_forecasting.py": {
+      "bytes": 5787,
+      "sha256": "85a6b1ce0a13b402bc5838e58b50325b633e602638f6b49c4915f97e297564c9"
+    },
+    "TSLib/layers/AutoCorrelation.py": {
+      "bytes": 6462,
+      "sha256": "354b44e54bdd39380c9f5c2bfaaf3b967fdbe80dc7998741dbfdfa5d521a040c"
+    },
+    "TSLib/layers/Autoformer_EncDec.py": {
+      "bytes": 6831,
+      "sha256": "48745b4bb647355e9845792a855df9c59fd7df7fcc664c765351fec390c4073e"
+    },
+    "TSLib/layers/Conv_Blocks.py": {
+      "bytes": 2376,
+      "sha256": "16d9f2d9e4fa094dc357901e32beecda9839709bcca02625e6447186933ce4e1"
+    },
+    "TSLib/layers/Crossformer_EncDec.py": {
+      "bytes": 4333,
+      "sha256": "ee2cc5c8d3a44f4de67ce986e6b442488826a20fa4d8f87991941a75587936a1"
+    },
+    "TSLib/layers/DWT_Decomposition.py": {
+      "bytes": 46759,
+      "sha256": "422af1eec77df1b9dcfdea3d457e545c8575da69da4f505f27ba54db0c9f7764"
+    },
+    "TSLib/layers/ETSformer_EncDec.py": {
+      "bytes": 11433,
+      "sha256": "4ba2a0b76381602e32341fcc1a6a74ca86d2347905589fb34a74f8e54d7023e3"
+    },
+    "TSLib/layers/Embed.py": {
+      "bytes": 7012,
+      "sha256": "17e7c3577324c41a0da427a199c955b782fde905aabb1f7cbc3c4e15ebd4ae35"
+    },
+    "TSLib/layers/FourierCorrelation.py": {
+      "bytes": 7523,
+      "sha256": "cea1095b3a94764f240e6ac67280d6ea7fac9f5ef54de137cd1f5e5adab1305f"
+    },
+    "TSLib/layers/MSGBlock.py": {
+      "bytes": 9954,
+      "sha256": "01d3d446a214c33062ba098f251a1e49ed8a342dd4372e973a0a8c0dde5cd8c0"
+    },
+    "TSLib/layers/MambaBlock.py": {
+      "bytes": 18260,
+      "sha256": "cbcbbd6cbb83366e40ffe5926da16b4ca0aa11b6649e2259750994b60527a390"
+    },
+    "TSLib/layers/MultiWaveletCorrelation.py": {
+      "bytes": 23039,
+      "sha256": "cf0b8faf45a1b7fab4a3c1c521623c0762e2f9d7375b20ba9a9acd2142747342"
+    },
+    "TSLib/layers/Pyraformer_EncDec.py": {
+      "bytes": 7433,
+      "sha256": "ab92396677a9ad2e49c7bf171e15c96108d388b8898d29ee520d18dfe0bd5306"
+    },
+    "TSLib/layers/SelfAttention_Family.py": {
+      "bytes": 12001,
+      "sha256": "6f6592aed0753e342fc04c01db70528c2eb191eeb067cd5fd4c8d348fddcb794"
+    },
+    "TSLib/layers/StandardNorm.py": {
+      "bytes": 2184,
+      "sha256": "3f690dc5fc0e395d4f1ffe6396717548d18bd04f4518258308bbe5f392703f5f"
+    },
+    "TSLib/layers/TimeFilter_layers.py": {
+      "bytes": 10046,
+      "sha256": "3441713bdb54de1153afe3d5e746de4e251c07b545492180a073c4f275df6b9f"
+    },
+    "TSLib/layers/Transformer_EncDec.py": {
+      "bytes": 4929,
+      "sha256": "7b26f4459735c341f161011f6bc24b9deb8ecc3bcf61e4f15431998272a44fb4"
+    },
+    "TSLib/layers/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "TSLib/models/Autoformer.py": {
+      "bytes": 6815,
+      "sha256": "e7d31b5071e4412bcece030f343450d2ca93932988ee912b95058d9955473810"
+    },
+    "TSLib/models/Chronos.py": {
+      "bytes": 1420,
+      "sha256": "7386167682450aeaf40fd6faaf07444f4bc95348d7a59c4793451c9815e70965"
+    },
+    "TSLib/models/Chronos2.py": {
+      "bytes": 1759,
+      "sha256": "093198a31974e720e72c1f438640334dabc5a8cfc88546e8b02e4ade85d80e5a"
+    },
+    "TSLib/models/Crossformer.py": {
+      "bytes": 6363,
+      "sha256": "f5892f70eb3fc320f69fa0a9b2019b68537cc5a5e5aa2ec544c15127b19e36f0"
+    },
+    "TSLib/models/DLinear.py": {
+      "bytes": 4501,
+      "sha256": "e03acaf97e70c85ea6bda6776b3a62550f84470afa7bc53dffccb6121626e7eb"
+    },
+    "TSLib/models/ETSformer.py": {
+      "bytes": 4599,
+      "sha256": "3cd25f1ea4dc18e926720b2976d86820363dcc5db0436e490f2b794630086035"
+    },
+    "TSLib/models/FEDformer.py": {
+      "bytes": 8587,
+      "sha256": "2d9051784362cf848f061cfec9038aff8ec2bb3047abdffe47f0ad0abdf88e62"
+    },
+    "TSLib/models/FiLM.py": {
+      "bytes": 11567,
+      "sha256": "866054afc57411ebaf47c270566c05302b19acf3a3663b0b86e9153e386d2dc6"
+    },
+    "TSLib/models/FreTS.py": {
+      "bytes": 4630,
+      "sha256": "2b6c9e0cd3d4f42bc74736343147812db94f029f1a8b13b098b9841705de5c18"
+    },
+    "TSLib/models/Informer.py": {
+      "bytes": 6395,
+      "sha256": "95dee85f6c0642dbfeee7736d526f9e20a54b5f5871a7085343b6a8be3cf56d2"
+    },
+    "TSLib/models/KANAD.py": {
+      "bytes": 3832,
+      "sha256": "8503dc8fffb3c1c5212c60da9d645c28ecf590ef5846d37dea9bcc6568f7e95d"
+    },
+    "TSLib/models/Koopa.py": {
+      "bytes": 13374,
+      "sha256": "056464ecec26ff00893f8ff4c372992c1c46c0563990d7c0593a945b8d7c4402"
+    },
+    "TSLib/models/LightTS.py": {
+      "bytes": 5622,
+      "sha256": "1de1583c4ee0bbfa0764fa9b158f09ac8bcd7ddf7f2d9f1b58ab1a03a7d13989"
+    },
+    "TSLib/models/MICN.py": {
+      "bytes": 9946,
+      "sha256": "a0cb59254e850bfd1d94114a73126c290e6baf2ea700132ede8aade680bbedbf"
+    },
+    "TSLib/models/MSGNet.py": {
+      "bytes": 9560,
+      "sha256": "e6f8f3fbd4e0bc9d77c78e2409969c4fe4b2fc6560e7c1f5cced2a809d8e9e59"
+    },
+    "TSLib/models/Mamba.py": {
+      "bytes": 1590,
+      "sha256": "de6c2ce01371e8cc7b0524df8caffaf299b58d093c4096661ad4cc66d216595e"
+    },
+    "TSLib/models/MambaSimple.py": {
+      "bytes": 5501,
+      "sha256": "0d8251e73c4b74eff403bf913bb4277bbc9427f69a419767121dc7ea0d0f6a95"
+    },
+    "TSLib/models/MambaSingleLayer.py": {
+      "bytes": 5326,
+      "sha256": "32db2b9a7081c9bec00a0c882d94ca0959cef05d6a96a0b4ccbbf9b2499cd4bb"
+    },
+    "TSLib/models/Moirai.py": {
+      "bytes": 1791,
+      "sha256": "f387c8ff2f06d37893d0c72bf93cf509e68e270c51da7887dbefbda02879ab41"
+    },
+    "TSLib/models/MultiPatchFormer.py": {
+      "bytes": 12067,
+      "sha256": "e8603a9d8b1e796a822171399a057bd3945cf51b38fb1661d91fe60ad79313b3"
+    },
+    "TSLib/models/Nonstationary_Transformer.py": {
+      "bytes": 10251,
+      "sha256": "8c12c8bddbfe7414a87efee19f019079e62e9ad7cc4e7627cb25d2886ae60c33"
+    },
+    "TSLib/models/PAttn.py": {
+      "bytes": 2500,
+      "sha256": "04a11e5b15afd261e005982c76424b219303114a3b32bfe3da00d1df862dae88"
+    },
+    "TSLib/models/PatchTST.py": {
+      "bytes": 9071,
+      "sha256": "29835d4fedddd3cbee26cc60d6a54c04513f5a9ca32e4a0d08de2c9e059084e5"
+    },
+    "TSLib/models/Pyraformer.py": {
+      "bytes": 4215,
+      "sha256": "6ec9a21d56fa47b81b706b05b7caf76f440daf3cb4ffe2dca9d2f149b02dd877"
+    },
+    "TSLib/models/Reformer.py": {
+      "bytes": 5090,
+      "sha256": "d559a572111615a3a6c0b2ed25e29a2678997a6406d44814aba97b24c1c63517"
+    },
+    "TSLib/models/SCINet.py": {
+      "bytes": 7357,
+      "sha256": "06dcae9cfce5d3dc09e8db9b537479421848ee678ffbd1d3ca0b5c335a1baf25"
+    },
+    "TSLib/models/SegRNN.py": {
+      "bytes": 4215,
+      "sha256": "764d4ad950ee65162c70746248754942cfb4ba661162d515caab0a4eedd12252"
+    },
+    "TSLib/models/Sundial.py": {
+      "bytes": 1309,
+      "sha256": "4acd97dbda41f644cda908c98178b9995b1853d707aba22dc21bbd9e56c74ae5"
+    },
+    "TSLib/models/TSMixer.py": {
+      "bytes": 1814,
+      "sha256": "a82942ddc22cba59f4161f3ea480eb0e474eba6f0ab2d13f2bd949f100b2ce87"
+    },
+    "TSLib/models/TemporalFusionTransformer.py": {
+      "bytes": 14027,
+      "sha256": "f1b348f304bcf8954059eaa356a2b2bafd73c2278e85bd62be5f794e73e59388"
+    },
+    "TSLib/models/TiDE.py": {
+      "bytes": 7222,
+      "sha256": "4ab07dec4ae85f8b7c3062ff7d2fec00be342968d41cf09e48d599d8e40f6143"
+    },
+    "TSLib/models/TiRex.py": {
+      "bytes": 1221,
+      "sha256": "87d3682830ddc1e2e8cfcc3673e275ec450789ac133ae4bfb221910184dcec1e"
+    },
+    "TSLib/models/TimeFilter.py": {
+      "bytes": 6769,
+      "sha256": "6cbce92f112a9907fe6117ea23527bf1864c0ea00721a812d786e86e0a1b0724"
+    },
+    "TSLib/models/TimeMixer.py": {
+      "bytes": 20056,
+      "sha256": "bbf378cab03d16d3e7ae907f7b3cefbac89ae1504e036270578d5d496ffbd133"
+    },
+    "TSLib/models/TimeMoE.py": {
+      "bytes": 1750,
+      "sha256": "fc13c8165d8687cdd720a9ce17704037f6576cbe578c8f2e291f44e8bc8f6734"
+    },
+    "TSLib/models/TimeXer.py": {
+      "bytes": 9019,
+      "sha256": "b334d7869544d0a5de7a35501d0342d7bd0be4ebda06ccc045855a42819728c0"
+    },
+    "TSLib/models/TimesFM.py": {
+      "bytes": 1756,
+      "sha256": "6407e32aacc7d67411e23fe9de270ce7d1af0e8c61f8e965942e16a75cffcc8b"
+    },
+    "TSLib/models/TimesNet.py": {
+      "bytes": 8735,
+      "sha256": "f64c4bed1fd7347090044a0163bd4209c9f9ec1c1b19ceff47842df36b64bba7"
+    },
+    "TSLib/models/Transformer.py": {
+      "bytes": 5561,
+      "sha256": "46ded6c516fd03951bce0a82c3f4245f0247efd01fb5bde775145cfbb6d8435d"
+    },
+    "TSLib/models/WPMixer.py": {
+      "bytes": 13212,
+      "sha256": "5b549f5454864d19a230747f0060dc00732fb0de6b50a359173e0d7a6b04ce8f"
+    },
+    "TSLib/models/__init__.py": {
+      "bytes": 5,
+      "sha256": "d97d758fc2ef4da5eb24a20e940538bb5b8f6ed81d9b2e6ecaf20a2b178daee2"
+    },
+    "TSLib/models/iTransformer.py": {
+      "bytes": 5735,
+      "sha256": "7fdc721d041b0f8f63be8fa794ecd68422fd958c7c8d449026320fd9f368788e"
+    },
+    "TSLib/run.py": {
+      "bytes": 16328,
+      "sha256": "db6dfa215520ba193fe7095380f9005949a958efa9526975410cb5d97afe3fc4"
+    },
+    "TSLib/utils/ADFtest.py": {
+      "bytes": 2490,
+      "sha256": "fcc30ead66778d2f70409740f8d54287fbeb032cd080695879a370722f7a4b26"
+    },
+    "TSLib/utils/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "TSLib/utils/augmentation.py": {
+      "bytes": 19234,
+      "sha256": "17bac803a96fb6c98d0822052c1edc9f6bc72ae37eec5aa859e9e2918d537b69"
+    },
+    "TSLib/utils/dtw.py": {
+      "bytes": 7197,
+      "sha256": "a12084ab35783e4c09ddfadb54b0253f1fa8a3499abd88c772f93f499bcffa2a"
+    },
+    "TSLib/utils/dtw_metric.py": {
+      "bytes": 5817,
+      "sha256": "308c56507b01a945f38796f2f9b4bb104adc213ab574aa2693f93635c9748889"
+    },
+    "TSLib/utils/losses.py": {
+      "bytes": 3459,
+      "sha256": "d7f924f9abdf9dbbf097b60329a25ad727b163111014954ebf5856370a1aa116"
+    },
+    "TSLib/utils/m4_summary.py": {
+      "bytes": 6174,
+      "sha256": "bfc7ba06736c3919b4542b0e68a15280642d80989a7f837132121136e8a4e8a7"
+    },
+    "TSLib/utils/masking.py": {
+      "bytes": 832,
+      "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef"
+    },
+    "TSLib/utils/metrics.py": {
+      "bytes": 866,
+      "sha256": "0a565c3f64d7cd29d9a87dee0c22d48f4a6a329476f893458cc18a35fa46a5df"
+    },
+    "TSLib/utils/print_args.py": {
+      "bytes": 3141,
+      "sha256": "423454ec7e2cefe6d24a458903f6080e866efdbe78c0ac2481b2cf32d44c558a"
+    },
+    "TSLib/utils/timefeatures.py": {
+      "bytes": 4369,
+      "sha256": "319b3da2ef15ccae95162b1b4f4a9a0b0da63fa0062a7f6006a06dd567258d85"
+    },
+    "TSLib/utils/tools.py": {
+      "bytes": 3694,
+      "sha256": "f47237f29d2a27570ef11871d9acdc51d1742b3bd1d8d09e5226e4140f4ad024"
+    },
+    "server.py": {
+      "bytes": 7722,
+      "sha256": "b47f2c56268927a0ba8a5957b8280dccb24419ff7e4d5b414cd82585ba9c56c7"
+    },
+    "start_tslib.sh": {
+      "bytes": 644,
+      "sha256": "e257469f1f38dac5af7cf9028a10825bb64977544306c6c9ebf143067f1127ee"
+    },
+    "tsl_common.py": {
+      "bytes": 4117,
+      "sha256": "4cd7c9ae6fb656eab963858bbc6a356569fb2fee63eefb459d9a4a01cbf77d44"
+    }
+  },
+  "training_assets": {
+    "train.py": {
+      "bytes": 5000,
+      "sha256": "5e43632eb607048635099e71b423c9c3dae19854867e194c61e425760031e75b",
+      "public": false
+    },
+    "train_energy.csv": {
+      "bytes": 105103,
+      "sha256": "9a2d450b8937a88df0bc8a74ab40eb5074da080f94627139e03482a4f2483443",
+      "public": false
+    },
+    "tslib_train_96.csv": {
+      "bytes": 82140504,
+      "sha256": "5ed429e9b8c6ea2c98eca9750b3949c06a60d082d3ccf7c973cb5506279e9fd6",
+      "public": false
+    }
+  },
+  "environment_sha256": "1de042769e4574e248ee176860bff5e66e6886613b883e8521b8cc1cd665f396",
+  "disclosure": {
+    "en": "Code, training data, and environment files are retained under controlled access. This manifest contains neither the files themselves nor internal absolute paths.",
+    "zh-CN": "代码、训练数据及环境文件受控保存，本清单不包含文件本体或内部绝对路径"
+  },
+  "versioning": "verified upstream commit plus controlled adapter snapshot",
+  "availability": "controlled",
+  "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+  "upstream_verification": {
+    "matched_file_count": 368,
+    "mismatched_file_count": 0,
+    "missing_file_count": 0,
+    "method": "Git blob hashes of all controlled upstream files compared with the commit tree"
+  }
+}

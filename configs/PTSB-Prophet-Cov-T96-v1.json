@@ -1,0 +1,55 @@
+{
+  "eval_version_id": "PTSB-Prophet-Cov-T96-v1",
+  "display_name": "PTSB-Prophet-Cov-T96-v1",
+  "architecture": "Prophet-Cov",
+  "category": "statistical_model",
+  "parameter_count": "—",
+  "covariate_mode": "weather_holiday",
+  "covariates": "weather_observed_holiday",
+  "data_form": "day_curve",
+  "tasks": [
+    "T+96"
+  ],
+  "training_paradigm": "online_fit",
+  "training_paradigm_label": {
+    "en": "Per-issue-date fitting",
+    "zh-CN": "逐期现场拟合"
+  },
+  "key_config": {
+    "en": "Holidays + weather exogenous variables · full historical input (365 days × 96 points)",
+    "zh-CN": "节假日+气象外生变量·全量历史输入（365天×96点）"
+  },
+  "implementation": {
+    "type": "online_fit",
+    "library": "prophet",
+    "version": "1.5.0",
+    "weights_public": false
+  },
+  "model_card": {
+    "en": "model_cards/PTSB-Prophet-Cov-T96-v1.md",
+    "zh-CN": "model_cards/PTSB-Prophet-Cov-T96-v1.zh-CN.md"
+  },
+  "config": "configs/PTSB-Prophet-Cov-T96-v1.json",
+  "weights_disclosure": "controlled",
+  "weather_features": [
+    "t",
+    "maxt",
+    "mint",
+    "humidity",
+    "rainfall",
+    "wind"
+  ],
+  "holiday_features": true,
+  "weather_feature_label": {
+    "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed; holidays",
+    "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速；节假日"
+  },
+  "category_label": {
+    "en": "Statistical model",
+    "zh-CN": "统计模型"
+  },
+  "covariates_label": {
+    "en": "Observed weather + holidays",
+    "zh-CN": "气象实况+节假日"
+  }
+}

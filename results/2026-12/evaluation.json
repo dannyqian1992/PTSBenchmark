@@ -1,0 +1,18 @@
+{
+  "evaluation_id": "2026-12",
+  "name": {
+    "en": "December 2026 Evaluation",
+    "zh-CN": "2026年12月评测"
+  },
+  "benchmark_version": "v1.0.0",
+  "evaluation_start": "2026-12-03",
+  "evaluation_end": "2026-12-12",
+  "status": "completed",
+  "model_version_count": 49,
+  "leaderboard_entry_count": 75,
+  "tasks": [
+    "T+96",
+    "D+7",
+    "D+40"
+  ]
+}

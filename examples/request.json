@@ -1,0 +1,55 @@
+{
+  "taskId": "eval_demo_0001",
+  "taskType": "01",
+  "modelId": "PTSB_LSTM_T96_V1",
+  "scenario": "01",
+  "resultUrl": "",
+  "sceneTags": [],
+  "inputData": [
+    {
+      "jobFlag": "DEMO_20260301_REGION_B",
+      "orgNo": "ORG_DEMO",
+      "predictPeriod": "01",
+      "startFcTime": "202603020000",
+      "endFcTime": "202603022345",
+      "columeNames": [
+        "time",
+        "load",
+        "temperature",
+        "humidity"
+      ],
+      "data": [
+        [
+          "202503020000",
+          "1023.5",
+          "8.2",
+          "61"
+        ],
+        [
+          "202503020015",
+          "1017.8",
+          "8.1",
+          "62"
+        ],
+        [
+          "202603012345",
+          "1210.6",
+          "9.1",
+          "58"
+        ],
+        [
+          "202603020000",
+          "",
+          "9.3",
+          "57"
+        ],
+        [
+          "202603020015",
+          "",
+          "9.2",
+          "58"
+        ]
+      ]
+    }
+  ]
+}

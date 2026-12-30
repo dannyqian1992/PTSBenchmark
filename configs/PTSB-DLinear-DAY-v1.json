@@ -1,0 +1,100 @@
+{
+  "eval_version_id": "PTSB-DLinear-DAY-v1",
+  "display_name": "PTSB-DLinear-DAY-v1",
+  "architecture": "DLinear",
+  "category": "deep_time_series_network",
+  "parameter_count": "7.8K",
+  "covariate_mode": "none",
+  "covariates": "none",
+  "data_form": "day_point",
+  "tasks": [
+    "D+7",
+    "D+40"
+  ],
+  "training_paradigm": "segmented_rolling_retrain",
+  "training_paradigm_label": {
+    "en": "Segment-based rolling training",
+    "zh-CN": "分段滚动训练"
+  },
+  "key_config": {
+    "en": "Lightweight configuration · 96 input points used",
+    "zh-CN": "轻量配置·实际用96点"
+  },
+  "implementation": {
+    "type": "benchmark_trained",
+    "upstream": "https://github.com/thuml/Time-Series-Library",
+    "adapter": "ptsb_training_inference_adapter",
+    "weights_public": false,
+    "code_snapshot": "manifests/tslib-code-snapshot.json",
+    "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+    "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+    "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+    "adapter_label": {
+      "en": "PTSBenchmark training and inference adaptation code",
+      "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+    }
+  },
+  "model_card": {
+    "en": "model_cards/PTSB-DLinear-DAY-v1.md",
+    "zh-CN": "model_cards/PTSB-DLinear-DAY-v1.zh-CN.md"
+  },
+  "config": "configs/PTSB-DLinear-DAY-v1.json",
+  "weights_disclosure": "controlled",
+  "weight_manifest": {
+    "expected_file_count": 63,
+    "verified_file_count": 63,
+    "reference": "manifests/weights/PTSB-DLinear-DAY-v1.json"
+  },
+  "training_segments": [
+    {
+      "train_end": "20200101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified"
+    },
+    {
+      "train_end": "20210101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified"
+    },
+    {
+      "train_end": "20220101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified"
+    },
+    {
+      "train_end": "20230101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified"
+    },
+    {
+      "train_end": "20240101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified"
+    },
+    {
+      "train_end": "20250101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified"
+    },
+    {
+      "train_end": "20260101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified"
+    }
+  ],
+  "category_label": {
+    "en": "Deep time series network",
+    "zh-CN": "深度时序网络"
+  },
+  "covariates_label": {
+    "en": "None",
+    "zh-CN": "无"
+  }
+}

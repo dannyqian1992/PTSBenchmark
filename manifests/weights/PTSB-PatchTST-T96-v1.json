@@ -1,0 +1,348 @@
+{
+  "schema_version": "1.0",
+  "eval_version_id": "PTSB-PatchTST-T96-v1",
+  "architecture": "PatchTST",
+  "data_form": "day_curve",
+  "availability": "controlled",
+  "expected_file_count": 27,
+  "verified_file_count": 27,
+  "segments": [
+    {
+      "train_end": "20240101",
+      "seq_len": 672,
+      "pred_len": 96,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2024/PatchTST_R01.pt",
+          "bytes": 3630632,
+          "sha256": "c20bf1fb2da32fd23683d9d584db31184fc07b3c6bbadf27775f66bac1a7627a",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2024/PatchTST_R02.pt",
+          "bytes": 3630632,
+          "sha256": "f27ad9b49c674aa175dd8704dddd2e815721dd1c1aeb0d2f01722b3d1ee9fa65",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2024/PatchTST_R03.pt",
+          "bytes": 3630632,
+          "sha256": "f2d5b683faf652cec689563a73c5e889ea6ac18a6a49ca12d7eb2b0cd12c099f",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2024/PatchTST_R04.pt",
+          "bytes": 3630632,
+          "sha256": "c3df6108202999246b881fdb8331f83709b419a14341902f4590df0d45794c3b",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2024/PatchTST_R05.pt",
+          "bytes": 3630632,
+          "sha256": "73e16018560ac567f04364aeb07e5ec1ebfbcfd282fc43603393bbe7a8551086",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2024/PatchTST_R06.pt",
+          "bytes": 3630632,
+          "sha256": "2701fb4f8fe68f7b4324dc291433955eddb549aaaab62e293f1ee354fec76338",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2024/PatchTST_R07.pt",
+          "bytes": 3630632,
+          "sha256": "a3b99b682e1dd73d4e607c7b4223b871bc93428eb64bad32f7232d6fdb1cfe47",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2024/PatchTST_R08.pt",
+          "bytes": 3630632,
+          "sha256": "8e5b4cb1b4ab29890c2f92079c4624dcf3103e4e153d27e35d5cb9ff8c6850a2",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2024/PatchTST_R09.pt",
+          "bytes": 3630632,
+          "sha256": "f3a1c16d78ab1d8c8226f9bf00154a7db504f62c54cf5d6d15657e2ea22d79df",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20250101",
+      "seq_len": 672,
+      "pred_len": 96,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2025/PatchTST_R01.pt",
+          "bytes": 3630632,
+          "sha256": "6d5a88c50fcfe0adbddff6cc3568a13e202b8188212cc309e9ebabc3902afc0d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2025/PatchTST_R02.pt",
+          "bytes": 3630632,
+          "sha256": "c0e1841b2c253dc82d771e8a1f8b9b979b2e35bd45a2cd8431d8bfd29568417e",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2025/PatchTST_R03.pt",
+          "bytes": 3630632,
+          "sha256": "b05e9ca5f146de7880566016fe65a32b1187e428898fc072ab42143aa6524ccf",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2025/PatchTST_R04.pt",
+          "bytes": 3630632,
+          "sha256": "35a4e896b415fc9e59902c11b216cf48ccf128fc9c7b093ae38acba33c259cc0",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2025/PatchTST_R05.pt",
+          "bytes": 3630632,
+          "sha256": "9202bc856cc74e4c8bb9e69475bce5e065fa3f2dfb4f604c10a7fb50a2a29206",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2025/PatchTST_R06.pt",
+          "bytes": 3630632,
+          "sha256": "a4b3947b69be04fa91492ac1ce80d1a5ada345675f0d48569828d81153b97f35",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2025/PatchTST_R07.pt",
+          "bytes": 3630632,
+          "sha256": "8a525d85e60a7b0b8cbd727e3da728cb52e8c6f8c805b9572dd1cc79557c7f8e",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2025/PatchTST_R08.pt",
+          "bytes": 3630632,
+          "sha256": "1684dad83fc7e07c1025ee3df8461fc9cdf55c18abd897c0d9f66f496f579afe",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2025/PatchTST_R09.pt",
+          "bytes": 3630632,
+          "sha256": "39e07bc74783d25a96684eefeeed98ef09f5a55edc4af5bd0c9472112b8f7073",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20260101",
+      "seq_len": 672,
+      "pred_len": 96,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2026/PatchTST_R01.pt",
+          "bytes": 3630632,
+          "sha256": "0050e2fe74c7ff0a0f1da7c8484ea082f9fa7432d3a685eaef9c87461251ae54",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2026/PatchTST_R02.pt",
+          "bytes": 3630632,
+          "sha256": "53c9a2594a371f886f0153b7995ab4adfc1a242cc0f8be0643d997ae63fab38c",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2026/PatchTST_R03.pt",
+          "bytes": 3630632,
+          "sha256": "1744a69c7e39dac6498678e0b18c0fb46521653041d5c9e0c003d16c44b1c403",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2026/PatchTST_R04.pt",
+          "bytes": 3630632,
+          "sha256": "562bdf17b00b1462c8455b539027f233661c7ad64e48af499b28d8c025719e6d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2026/PatchTST_R05.pt",
+          "bytes": 3630632,
+          "sha256": "2863ea164b334d6913441ed81bd8458c9fbdf561fc0b297b794120ffc38e26c5",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2026/PatchTST_R06.pt",
+          "bytes": 3630632,
+          "sha256": "d7da4d8a6122db20bbb982d907aac4db66f2c55fd700db103bda68e7439c0e31",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2026/PatchTST_R07.pt",
+          "bytes": 3630632,
+          "sha256": "c6388dbb7ece597676f9fd12002830b811611cd3572e5c9d30e227be221a4555",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2026/PatchTST_R08.pt",
+          "bytes": 3630632,
+          "sha256": "6c8c96a03509edff3958ed2269da277e3321d03b282a9d175c6dd2f41cdc6180",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2026/PatchTST_R09.pt",
+          "bytes": 3630632,
+          "sha256": "4bf75ed2dc2585b8b07fd54dfb56cc9f7da32c1e0e61e564b84608012c38b42b",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    }
+  ],
+  "anonymization": {
+    "region_identifiers": "pseudonymized",
+    "file_paths": "public_aliases",
+    "actual_identifiers": "controlled",
+    "label": {
+      "en": "Region identifiers and file paths are public aliases; actual identifiers are retained under controlled access.",
+      "zh-CN": "地区标识与文件路径为公开别名，真实标识受控保存。"
+    }
+  },
+  "artifact_region_count": 9,
+  "leaderboard_region_count": 9,
+  "artifact_scope_label": {
+    "en": "Only artifacts for the nine leaderboard regions are listed. Three non-scored training artifacts are retained under controlled access.",
+    "zh-CN": "仅列出9个榜单参评地区的权重工件。另有3个非参评训练工件受控保存。"
+  },
+  "non_scored_artifact_count": 3
+}

@@ -1,0 +1,42 @@
+{
+  "eval_version_id": "PTSB-XGBoost-T96-v1",
+  "display_name": "PTSB-XGBoost-T96-v1",
+  "architecture": "XGBoost",
+  "category": "machine_learning",
+  "parameter_count": "—",
+  "covariate_mode": "none",
+  "covariates": "none",
+  "data_form": "day_curve",
+  "tasks": [
+    "T+96"
+  ],
+  "training_paradigm": "online_fit",
+  "training_paradigm_label": {
+    "en": "Per-issue-date fitting",
+    "zh-CN": "逐期现场拟合"
+  },
+  "key_config": {
+    "en": "300 trees · depth 8 · full historical input (365 days × 96 points)",
+    "zh-CN": "300树·深8·全量历史输入（365天×96点）"
+  },
+  "implementation": {
+    "type": "online_fit",
+    "library": "xgboost",
+    "version": "3.0.5",
+    "weights_public": false
+  },
+  "model_card": {
+    "en": "model_cards/PTSB-XGBoost-T96-v1.md",
+    "zh-CN": "model_cards/PTSB-XGBoost-T96-v1.zh-CN.md"
+  },
+  "config": "configs/PTSB-XGBoost-T96-v1.json",
+  "weights_disclosure": "controlled",
+  "category_label": {
+    "en": "Machine learning",
+    "zh-CN": "机器学习"
+  },
+  "covariates_label": {
+    "en": "None",
+    "zh-CN": "无"
+  }
+}

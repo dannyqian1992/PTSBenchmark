@@ -1,0 +1,26 @@
+rank,model,eval_version_id,parameter_count,covariates,category,training,accuracy_pct,mae,rmse,unit,weighted_accuracy_pct,key_config,evaluation_date
+1,Chronos-3-Large-Cov,PTSB-Chronos-3-Large-Cov-DAY-v1,1.5B,weather_observed,time_series_foundation_model,zero_shot,93.71,451.45,844.83,10^4 kWh,93.59,Public pretrained weights · 365 daily input values,2026-12-09
+2,TimesFM-3.0-Cov,PTSB-TimesFM-3.0-Cov-DAY-v1,330M,weather_observed,time_series_foundation_model,zero_shot,93.08,502.11,891.72,10^4 kWh,92.91,Public pretrained weights · 365 daily input values,2026-12-08
+3,Chronos-2-Cov,PTSB-Chronos-2-Cov-DAY-v1,120M,weather_observed,time_series_foundation_model,zero_shot,92.77,529.75,922.43,10^4 kWh,92.60,Public pretrained weights · 365 daily input values,2026-12-08
+4,Chronos-3-Large,PTSB-Chronos-3-Large-DAY-v1,1.5B,none,time_series_foundation_model,zero_shot,91.95,610.87,1037.32,10^4 kWh,91.78,Public pretrained weights · 365 daily input values,2026-12-09
+5,TimesFM-3.0,PTSB-TimesFM-3.0-DAY-v1,330M,none,time_series_foundation_model,zero_shot,91.82,634.89,1061.41,10^4 kWh,91.50,Public pretrained weights · 365 daily input values,2026-12-04
+6,Chronos-2,PTSB-Chronos-2-DAY-v1,120M,none,time_series_foundation_model,zero_shot,90.97,706.60,1206.61,10^4 kWh,90.56,Public pretrained weights · 365 daily input values,2026-12-04
+7,Chronos-T5,PTSB-Chronos-T5-DAY-v1,200M,none,time_series_foundation_model,zero_shot,90.49,747.17,1234.63,10^4 kWh,90.06,Public pretrained weights · 365 daily input values,2026-12-04
+8,PTSB-ARIMA-DAY-v1,PTSB-ARIMA-DAY-v1,—,none,statistical_model,online_fit,90.47,744.11,1259.36,10^4 kWh,89.99,"Fixed order (2,1,2) · full historical input",2026-12-04
+9,Chronos-Bolt,PTSB-Chronos-Bolt-DAY-v1,205M,none,time_series_foundation_model,zero_shot,90.34,752.54,1243.87,10^4 kWh,89.96,Public pretrained weights · 365 daily input values,2026-12-04
+10,PTSB-LightGBM-Cov-DAY-v1,PTSB-LightGBM-Cov-DAY-v1,—,weather_observed,machine_learning,online_fit,90.16,791.17,1293.95,10^4 kWh,89.46,300 trees · depth 8 · full historical input,2026-12-08
+11,PTSB-GBDT-Cov-DAY-v1,PTSB-GBDT-Cov-DAY-v1,—,weather_observed,machine_learning,online_fit,90.15,795.07,1314.30,10^4 kWh,89.45,200 trees · depth 5 · full historical input,2026-12-08
+12,PTSB-XGBoost-Cov-DAY-v1,PTSB-XGBoost-Cov-DAY-v1,—,weather_observed,machine_learning,online_fit,90.02,812.29,1349.99,10^4 kWh,89.24,300 trees · depth 8 · full historical input,2026-12-08
+13,PTSB-Prophet-Cov-DAY-v1,PTSB-Prophet-Cov-DAY-v1,—,weather_observed_holiday,statistical_model,online_fit,89.64,810.81,1373.53,10^4 kWh,89.35,Holidays + weather exogenous variables · full historical input,2026-12-08
+14,PTSB-Prophet-DAY-v1,PTSB-Prophet-DAY-v1,—,none,statistical_model,online_fit,88.96,875.03,1458.20,10^4 kWh,88.62,Yearly/weekly/daily seasonality · full historical input,2026-12-03
+15,PTSB-LightGBM-DAY-v1,PTSB-LightGBM-DAY-v1,—,none,machine_learning,online_fit,88.72,939.69,1520.33,10^4 kWh,87.69,300 trees · depth 8 · full historical input,2026-12-04
+16,PTSB-TiDE-DAY-v1,PTSB-TiDE-DAY-v1,78K,none,deep_time_series_network,segmented_rolling_retrain,88.62,891.29,1417.46,10^4 kWh,87.90,Lightweight configuration · 96 input points used,2026-12-05
+17,PTSB-GBDT-DAY-v1,PTSB-GBDT-DAY-v1,—,none,machine_learning,online_fit,88.60,949.75,1534.32,10^4 kWh,87.59,200 trees · depth 5 · full historical input,2026-12-04
+18,PTSB-XGBoost-DAY-v1,PTSB-XGBoost-DAY-v1,—,none,machine_learning,online_fit,88.52,956.51,1554.07,10^4 kWh,87.50,300 trees · depth 8 · full historical input,2026-12-04
+19,PTSB-PatchTST-DAY-v1,PTSB-PatchTST-DAY-v1,419K,none,deep_time_series_network,segmented_rolling_retrain,88.28,921.82,1483.23,10^4 kWh,87.46,Lightweight configuration · 96 input points used,2026-12-05
+20,PTSB-iTransformer-DAY-v1,PTSB-iTransformer-DAY-v1,76K,none,deep_time_series_network,segmented_rolling_retrain,87.86,969.06,1524.33,10^4 kWh,86.90,Lightweight configuration · 96 input points used,2026-12-05
+21,PTSB-TimesNet-DAY-v1,PTSB-TimesNet-DAY-v1,9.7M,none,deep_time_series_network,segmented_rolling_retrain,87.06,1034.84,1610.70,10^4 kWh,85.85,Lightweight configuration · 96 input points used,2026-12-05
+22,PTSB-Autoformer-DAY-v1,PTSB-Autoformer-DAY-v1,757K,none,deep_time_series_network,segmented_rolling_retrain,86.52,1103.41,1692.91,10^4 kWh,85.14,Lightweight configuration · 96 input points used,2026-12-05
+23,PTSB-DLinear-DAY-v1,PTSB-DLinear-DAY-v1,7.8K,none,deep_time_series_network,segmented_rolling_retrain,85.53,1274.85,1903.36,10^4 kWh,84.38,Lightweight configuration · 96 input points used,2026-12-05
+24,PTSB-TSMixer-DAY-v1,PTSB-TSMixer-DAY-v1,29K,none,deep_time_series_network,segmented_rolling_retrain,83.00,1501.06,2239.36,10^4 kWh,81.78,Lightweight configuration · 96 input points used,2026-12-05
+25,PTSB-LSTM-DAY-v1,PTSB-LSTM-DAY-v1,53K,none,deep_time_series_network,segmented_rolling_retrain,78.74,1978.93,2823.29,10^4 kWh,76.82,Lightweight configuration · 96 input points used,2026-12-05

@@ -1,0 +1,55 @@
+{
+  "eval_version_id": "PTSB-Chronos-3-Large-Cov-T96-v1",
+  "display_name": "Chronos-3-Large-Cov",
+  "architecture": "Chronos-3-Large-Cov",
+  "category": "time_series_foundation_model",
+  "parameter_count": "1.5B",
+  "covariate_mode": "weather",
+  "covariates": "weather_observed",
+  "data_form": "day_curve",
+  "tasks": [
+    "T+96"
+  ],
+  "training_paradigm": "zero_shot",
+  "training_paradigm_label": {
+    "en": "Zero-shot inference",
+    "zh-CN": "零样本推理"
+  },
+  "key_config": {
+    "en": "Public pretrained weights · 32,768 input points used",
+    "zh-CN": "公开预训练权重·实际用32768点"
+  },
+  "implementation": {
+    "type": "public_pretrained",
+    "repository": "https://huggingface.co/amazon/chronos-3-large",
+    "revision": "7145d9f8c5e26d06b13dd03a26cb3276e22be9f6",
+    "weights_public": true
+  },
+  "model_card": {
+    "en": "model_cards/PTSB-Chronos-3-Large-Cov-T96-v1.md",
+    "zh-CN": "model_cards/PTSB-Chronos-3-Large-Cov-T96-v1.zh-CN.md"
+  },
+  "config": "configs/PTSB-Chronos-3-Large-Cov-T96-v1.json",
+  "weights_disclosure": "public",
+  "weather_features": [
+    "t",
+    "maxt",
+    "mint",
+    "humidity",
+    "rainfall",
+    "wind"
+  ],
+  "holiday_features": false,
+  "weather_feature_label": {
+    "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed",
+    "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速"
+  },
+  "category_label": {
+    "en": "Time series foundation model",
+    "zh-CN": "时序基础模型"
+  },
+  "covariates_label": {
+    "en": "Observed weather",
+    "zh-CN": "气象实况"
+  }
+}

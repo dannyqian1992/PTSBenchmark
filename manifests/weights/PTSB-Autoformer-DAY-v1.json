@@ -1,0 +1,776 @@
+{
+  "schema_version": "1.0",
+  "eval_version_id": "PTSB-Autoformer-DAY-v1",
+  "architecture": "Autoformer",
+  "data_form": "day_point",
+  "availability": "controlled",
+  "expected_file_count": 63,
+  "verified_file_count": 63,
+  "segments": [
+    {
+      "train_end": "20200101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2020/Autoformer_R01.pt",
+          "bytes": 3044426,
+          "sha256": "b38b04718c3bb85c971a457e212aa279ccfbb97b12a05476401553e3e7eaea98",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2020/Autoformer_R02.pt",
+          "bytes": 3044426,
+          "sha256": "74d4b5643b1befbcff707d6710ee21be73f289e2ab76f13f008486ecf65b8c67",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2020/Autoformer_R03.pt",
+          "bytes": 3044426,
+          "sha256": "bb89347fe432f86e9af118bbde1699bcf11224158c50ca77f8285756ea574d4f",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2020/Autoformer_R04.pt",
+          "bytes": 3044426,
+          "sha256": "20ab448ec105939441e7322dd7711d33a6bef551daff13a3737f54bc1c320cec",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2020/Autoformer_R05.pt",
+          "bytes": 3044426,
+          "sha256": "35718c82d25c56c817dbd063e469bd3b676dd370757568e6006a0d0035e2a7f8",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2020/Autoformer_R06.pt",
+          "bytes": 3044426,
+          "sha256": "abc1b3de2a2537c75e2db6a9a1e0f07b2bd81d9ec20a0b90e22268b5756d9dfd",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2020/Autoformer_R07.pt",
+          "bytes": 3044426,
+          "sha256": "498db543bb0992c598344b25e16b8c2cb1c872595e2994b684dc1f0a4d226357",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2020/Autoformer_R08.pt",
+          "bytes": 3044426,
+          "sha256": "215fd635934ee9567f0da00deba7d4db65d9b4d7614d5ca2221365b3fba982ff",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2020/Autoformer_R09.pt",
+          "bytes": 3044426,
+          "sha256": "a26240faba4224523fabe607c11ddbbe9f905365cdcc459e1c18177a1030f321",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20210101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2021/Autoformer_R01.pt",
+          "bytes": 3044426,
+          "sha256": "96b1976118c7149867066ea67458d64761024bfdd0c4d8da5c0ea148e0b73947",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2021/Autoformer_R02.pt",
+          "bytes": 3044426,
+          "sha256": "128d0ec707b61c5ac870aed34df15d881f1619676c7384184eb23d3d7d021b3b",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2021/Autoformer_R03.pt",
+          "bytes": 3044426,
+          "sha256": "0d4c6030c4de6e9fd6cabc124a09a73ab714038a1df34dcf0a09d541d875da76",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2021/Autoformer_R04.pt",
+          "bytes": 3044426,
+          "sha256": "e1ced55f5b49bb3d8da46c21e658a32f572b24d17f34846a52d23dbd9786777d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2021/Autoformer_R05.pt",
+          "bytes": 3044426,
+          "sha256": "8f41dcc716e6bf54617c2c812b8b67c9828e4983e425ed9dfd7c2e08ae557f1b",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2021/Autoformer_R06.pt",
+          "bytes": 3044426,
+          "sha256": "4ef437cfb03b372d6a77be0ff51268d8dd7266f0ad099a94cec285427095539a",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2021/Autoformer_R07.pt",
+          "bytes": 3044426,
+          "sha256": "5cd394e385830d243a629f20f577354ab353e2f9a1b685c537faa274886c66b9",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2021/Autoformer_R08.pt",
+          "bytes": 3044426,
+          "sha256": "7d068c0855bdc77f44cd515c310b41f9c3456d79f9cc390bbab1fbc2d0b7f540",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2021/Autoformer_R09.pt",
+          "bytes": 3044426,
+          "sha256": "e6d1f3f2304a42dda31f1c24f02a7f637c2cc7222688d05bc681c820433ffcde",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20220101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2022/Autoformer_R01.pt",
+          "bytes": 3044426,
+          "sha256": "f2df43a5fc82f7db9d41c0c0ee2dbcd03fd4b8c2064bbbfec4067c42765268c6",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2022/Autoformer_R02.pt",
+          "bytes": 3044426,
+          "sha256": "0752fc5932d54ff74885daa199b970129ce7bd4a9b7bce71efbaabe7774bbfe3",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2022/Autoformer_R03.pt",
+          "bytes": 3044426,
+          "sha256": "9ce7975d3147ac55f07877821de717b373371b6bd4c1fa204b5b882ecb9f2209",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2022/Autoformer_R04.pt",
+          "bytes": 3044426,
+          "sha256": "efb8876406aed0c06d357b22e3fc6064286737b96bb84024a94133e9e0eaa5aa",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2022/Autoformer_R05.pt",
+          "bytes": 3044426,
+          "sha256": "9d42a53580d635363672573b6db57b4832c7e596f3c05c58fa31672e5da87842",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2022/Autoformer_R06.pt",
+          "bytes": 3044426,
+          "sha256": "0c04a5ac9646edac3dc8d0cd29ed21222f439517e44243d47afd94980f901d0e",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2022/Autoformer_R07.pt",
+          "bytes": 3044426,
+          "sha256": "9839ff0152fc72f51119849838e270aec1317538f869d92214b8444055944d94",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2022/Autoformer_R08.pt",
+          "bytes": 3044426,
+          "sha256": "98906d9b48f2281acd5f20881244928d98d121c557facaa2cb15e52417d3f6ce",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2022/Autoformer_R09.pt",
+          "bytes": 3044426,
+          "sha256": "b2137a8bb2745279f74e8b08d130fcc9dffad9329e82e95603d1c7d07f0dcd38",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20230101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2023/Autoformer_R01.pt",
+          "bytes": 3044426,
+          "sha256": "7f9e2b3e389318aacac09b2a3795ebb7faa0a8e4ece0cb26ff073575ddf889b2",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2023/Autoformer_R02.pt",
+          "bytes": 3044426,
+          "sha256": "8dced2250cdd0b3c6b271e311121c96981a663746411e7960b0d0c52077c891d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2023/Autoformer_R03.pt",
+          "bytes": 3044426,
+          "sha256": "51ff2247d68ac605fc0e19418d6ddc04a88a214f7398c868c7221af841a87420",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2023/Autoformer_R04.pt",
+          "bytes": 3044426,
+          "sha256": "9adde2b12afffe64d75294781d25fa34f62f82513804f490b0e96fe85cbdcfc3",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2023/Autoformer_R05.pt",
+          "bytes": 3044426,
+          "sha256": "75521775c844c429c60c0343f04a1769614b66c01374c1e606e604e303baba46",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2023/Autoformer_R06.pt",
+          "bytes": 3044426,
+          "sha256": "fda2a75648fc4b0d5d9e6fba260aa2c9b924ee1a2240a5669989102cc055cdb4",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2023/Autoformer_R07.pt",
+          "bytes": 3044426,
+          "sha256": "879c5efaf9cce97afd32c11da7e209df5f1af975cfdfa0e298dc241b52ccde0f",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2023/Autoformer_R08.pt",
+          "bytes": 3044426,
+          "sha256": "a264036c5034e57a8db1309598f2481904a1289e7bda28718a4ff23552bc545d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2023/Autoformer_R09.pt",
+          "bytes": 3044426,
+          "sha256": "c46032c8a4f3b255f0a8f525426317652bf6be1fc00f8e1653d4f5227cc1cd8d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20240101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2024/Autoformer_R01.pt",
+          "bytes": 3044426,
+          "sha256": "7602afb678304de27c660a6b3b3ab77ba17487ad8b46cdd6f057a6f1812a7b62",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2024/Autoformer_R02.pt",
+          "bytes": 3044426,
+          "sha256": "da56f9fde3678c678414dabcaedf8de56d554ffe95ad8e439579a96cd5ff0639",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2024/Autoformer_R03.pt",
+          "bytes": 3044426,
+          "sha256": "9f5e231641189006b0a64f5317a44096b3f890117e6bf98daf5ccdbbfe508e2d",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2024/Autoformer_R04.pt",
+          "bytes": 3044426,
+          "sha256": "cdf98c3e73f50a8980c6f56a7f103995561c3c402de93842a9700135e151aeff",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2024/Autoformer_R05.pt",
+          "bytes": 3044426,
+          "sha256": "1f775e106152bd97f384f2c6e4b4a4e3f5efa92deed58514f953ac3f424649df",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2024/Autoformer_R06.pt",
+          "bytes": 3044426,
+          "sha256": "8a9e91eb5709ba32be69e62ca2a129dbb927c674c7729a602671fe474a432977",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2024/Autoformer_R07.pt",
+          "bytes": 3044426,
+          "sha256": "eac40e16810237772a45d6ecc23da44920f5171d59a9a38f5a838b227afa21b6",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2024/Autoformer_R08.pt",
+          "bytes": 3044426,
+          "sha256": "4b142915adba6c0e817b86cd617fc506a63516a1e4a1a39a11d4d5c336fe1896",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2024/Autoformer_R09.pt",
+          "bytes": 3044426,
+          "sha256": "8396779bf5842c9c7325c0b82f7d3c52c7aafbebee2d22228ed75a572db09353",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20250101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2025/Autoformer_R01.pt",
+          "bytes": 3044426,
+          "sha256": "0af29e802068cf34cc3dc789b9b99d3ef9763700ddc9259661626e3b94a8c23c",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2025/Autoformer_R02.pt",
+          "bytes": 3044426,
+          "sha256": "1e1a2dceaf94d93227d3d66687c00a6e50351157d7aa16aa388ab5ca6fed93e4",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2025/Autoformer_R03.pt",
+          "bytes": 3044426,
+          "sha256": "14296cc6f47aa54cbeff59a3e65e9d4622c2efcefcdc5f4ee317355477125a73",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2025/Autoformer_R04.pt",
+          "bytes": 3044426,
+          "sha256": "d1651150c691f35ff55a26017060e64a90dabfb67afd9cb3c2cdd4bb81e85c66",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2025/Autoformer_R05.pt",
+          "bytes": 3044426,
+          "sha256": "e5d50c8b6341ea60e6e9749ae5ade12dd79217846e2e41746f472fb3cff5978f",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2025/Autoformer_R06.pt",
+          "bytes": 3044426,
+          "sha256": "91c95d717e48ecdda39c199fb51ea84757f89e6cc25830aaa73ee046c00cc7b7",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2025/Autoformer_R07.pt",
+          "bytes": 3044426,
+          "sha256": "6bac25c23955bb10bba0724816f6c9c99ca6db1357d50b4cf566b3fbe356341b",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2025/Autoformer_R08.pt",
+          "bytes": 3044426,
+          "sha256": "062947d5802e6f700b054e1bac0f62d5992e443a7eb6a43fcbe2bc74860fa9e7",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2025/Autoformer_R09.pt",
+          "bytes": 3044426,
+          "sha256": "f09ead1bc747c4ec745d8580096908c883b752cf2bfd3644a6e6415bb7093823",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    },
+    {
+      "train_end": "20260101",
+      "seq_len": 96,
+      "pred_len": 40,
+      "status": "verified",
+      "files": [
+        {
+          "region": "R01",
+          "file": "2026/Autoformer_R01.pt",
+          "bytes": 3044426,
+          "sha256": "a933affe1797f2bb97d7baaf47fe7e3187815b8bce0b9b923e86c5492f9b8115",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R01",
+            "zh-CN": "区域R01"
+          }
+        },
+        {
+          "region": "R02",
+          "file": "2026/Autoformer_R02.pt",
+          "bytes": 3044426,
+          "sha256": "a7d510bc14f04226db01eddcf06ebc195286f439a0ec738a2e5e80a529136465",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R02",
+            "zh-CN": "区域R02"
+          }
+        },
+        {
+          "region": "R03",
+          "file": "2026/Autoformer_R03.pt",
+          "bytes": 3044426,
+          "sha256": "f868112a37aca684d807fcced92b582ee9d05074f84f6e86e89a379cf9838ea9",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R03",
+            "zh-CN": "区域R03"
+          }
+        },
+        {
+          "region": "R04",
+          "file": "2026/Autoformer_R04.pt",
+          "bytes": 3044426,
+          "sha256": "98f0665037c50224501e1dc289f31fa4603fc83acdaece104d84a1f3d6ac18fc",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R04",
+            "zh-CN": "区域R04"
+          }
+        },
+        {
+          "region": "R05",
+          "file": "2026/Autoformer_R05.pt",
+          "bytes": 3044426,
+          "sha256": "48dcdcbf95fcf0792744a947329dc561da903309866214f671628dfa1faf5de9",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R05",
+            "zh-CN": "区域R05"
+          }
+        },
+        {
+          "region": "R06",
+          "file": "2026/Autoformer_R06.pt",
+          "bytes": 3044426,
+          "sha256": "c953d5ac8022de959874246fb1002ec1ee5322069615f0c62c18009fe8342d76",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R06",
+            "zh-CN": "区域R06"
+          }
+        },
+        {
+          "region": "R07",
+          "file": "2026/Autoformer_R07.pt",
+          "bytes": 3044426,
+          "sha256": "d9d13184b2212687ec83b8da5c64ab897fc3b77d16b053a2074b8fd7b3ddfbef",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R07",
+            "zh-CN": "区域R07"
+          }
+        },
+        {
+          "region": "R08",
+          "file": "2026/Autoformer_R08.pt",
+          "bytes": 3044426,
+          "sha256": "936e147ab904a0b12992f1d1fec0e53f98f1df8a09032505555a7a04ec0c70dd",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R08",
+            "zh-CN": "区域R08"
+          }
+        },
+        {
+          "region": "R09",
+          "file": "2026/Autoformer_R09.pt",
+          "bytes": 3044426,
+          "sha256": "051e34b0b3b43b73e1f2a67abcb2bdbe43cf302fc8322732c2e544d982333788",
+          "status": "verified",
+          "region_label": {
+            "en": "Region R09",
+            "zh-CN": "区域R09"
+          }
+        }
+      ]
+    }
+  ],
+  "anonymization": {
+    "region_identifiers": "pseudonymized",
+    "file_paths": "public_aliases",
+    "actual_identifiers": "controlled",
+    "label": {
+      "en": "Region identifiers and file paths are public aliases; actual identifiers are retained under controlled access.",
+      "zh-CN": "地区标识与文件路径为公开别名，真实标识受控保存。"
+    }
+  },
+  "artifact_region_count": 9,
+  "leaderboard_region_count": 9,
+  "non_scored_artifact_count": 0,
+  "artifact_scope_label": {
+    "en": "Only artifacts for the nine leaderboard regions are listed.",
+    "zh-CN": "仅列出9个榜单参评地区的权重工件。"
+  }
+}

@@ -1,0 +1,17 @@
+Documentation License
+=====================
+
+The documentation, model cards, technical report, and published result tables in
+this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+You are free to share and adapt the material under the terms of this license,
+provided that appropriate attribution is given, a link to the license is
+provided, and any changes are indicated.
+
+License text: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This license does not grant access to business data, private model weights,
+private evaluation logs, or other materials explicitly excluded from the public
+release. Those materials are not part of the licensed public dataset.

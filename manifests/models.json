@@ -1,0 +1,2978 @@
+[
+  {
+    "eval_version_id": "PTSB-Prophet-DAY-v1",
+    "display_name": "PTSB-Prophet-DAY-v1",
+    "architecture": "Prophet",
+    "category": "statistical_model",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "Yearly/weekly/daily seasonality · full historical input",
+      "zh-CN": "年/周/日季节性·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "prophet",
+      "version": "1.5.0",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Prophet-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Prophet-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Prophet-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Statistical model",
+      "zh-CN": "统计模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Prophet-Cov-DAY-v1",
+    "display_name": "PTSB-Prophet-Cov-DAY-v1",
+    "architecture": "Prophet-Cov",
+    "category": "statistical_model",
+    "parameter_count": "—",
+    "covariate_mode": "weather_holiday",
+    "covariates": "weather_observed_holiday",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "Holidays + weather exogenous variables · full historical input",
+      "zh-CN": "节假日+气象外生变量·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "prophet",
+      "version": "1.5.0",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Prophet-Cov-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Prophet-Cov-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Prophet-Cov-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weather_features": [
+      "t",
+      "maxt",
+      "mint",
+      "humidity",
+      "rainfall",
+      "wind"
+    ],
+    "holiday_features": true,
+    "weather_feature_label": {
+      "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed; holidays",
+      "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速；节假日"
+    },
+    "category_label": {
+      "en": "Statistical model",
+      "zh-CN": "统计模型"
+    },
+    "covariates_label": {
+      "en": "Observed weather + holidays",
+      "zh-CN": "气象实况+节假日"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-XGBoost-Cov-T96-v1",
+    "display_name": "PTSB-XGBoost-Cov-T96-v1",
+    "architecture": "XGBoost-Cov",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "300 trees · depth 8 · full historical input (365 days × 96 points)",
+      "zh-CN": "300树·深8·全量历史输入（365天×96点）"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "xgboost",
+      "version": "3.0.5",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-XGBoost-Cov-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-XGBoost-Cov-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-XGBoost-Cov-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weather_features": [
+      "t",
+      "maxt",
+      "mint",
+      "humidity",
+      "rainfall",
+      "wind"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed",
+      "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速"
+    },
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-LightGBM-Cov-T96-v1",
+    "display_name": "PTSB-LightGBM-Cov-T96-v1",
+    "architecture": "LightGBM-Cov",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "300 trees · depth 8 · full historical input (365 days × 96 points)",
+      "zh-CN": "300树·深8·全量历史输入（365天×96点）"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "lightgbm",
+      "version": "3.3.5",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-LightGBM-Cov-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-LightGBM-Cov-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-LightGBM-Cov-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weather_features": [
+      "t",
+      "maxt",
+      "mint",
+      "humidity",
+      "rainfall",
+      "wind"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed",
+      "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速"
+    },
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-GBDT-Cov-T96-v1",
+    "display_name": "PTSB-GBDT-Cov-T96-v1",
+    "architecture": "GBDT-Cov",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "200 trees · depth 5 · full historical input (365 days × 96 points)",
+      "zh-CN": "200树·深5·全量历史输入（365天×96点）"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "scikit-learn",
+      "version": "1.7.2",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-GBDT-Cov-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-GBDT-Cov-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-GBDT-Cov-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weather_features": [
+      "t",
+      "maxt",
+      "mint",
+      "humidity",
+      "rainfall",
+      "wind"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed",
+      "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速"
+    },
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Prophet-Cov-T96-v1",
+    "display_name": "PTSB-Prophet-Cov-T96-v1",
+    "architecture": "Prophet-Cov",
+    "category": "statistical_model",
+    "parameter_count": "—",
+    "covariate_mode": "weather_holiday",
+    "covariates": "weather_observed_holiday",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "Holidays + weather exogenous variables · full historical input (365 days × 96 points)",
+      "zh-CN": "节假日+气象外生变量·全量历史输入（365天×96点）"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "prophet",
+      "version": "1.5.0",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Prophet-Cov-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Prophet-Cov-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Prophet-Cov-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weather_features": [
+      "t",
+      "maxt",
+      "mint",
+      "humidity",
+      "rainfall",
+      "wind"
+    ],
+    "holiday_features": true,
+    "weather_feature_label": {
+      "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed; holidays",
+      "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速；节假日"
+    },
+    "category_label": {
+      "en": "Statistical model",
+      "zh-CN": "统计模型"
+    },
+    "covariates_label": {
+      "en": "Observed weather + holidays",
+      "zh-CN": "气象实况+节假日"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-2-T96-v1",
+    "display_name": "Chronos-2",
+    "architecture": "Chronos-2",
+    "category": "time_series_foundation_model",
+    "parameter_count": "120M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 8,192 input points used",
+      "zh-CN": "公开预训练权重·实际用8192点"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-2",
+      "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-2-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-2-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-2-T96-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-Bolt-T96-v1",
+    "display_name": "Chronos-Bolt",
+    "architecture": "Chronos-Bolt",
+    "category": "time_series_foundation_model",
+    "parameter_count": "205M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 2,048 input points used",
+      "zh-CN": "公开预训练权重·实际用2048点"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-bolt-base",
+      "revision": "5d9f166d69f47aef3401367a7b842e78fe97b121",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-Bolt-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-Bolt-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-Bolt-T96-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-T5-T96-v1",
+    "display_name": "Chronos-T5",
+    "architecture": "Chronos-T5",
+    "category": "time_series_foundation_model",
+    "parameter_count": "200M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 512 input points used",
+      "zh-CN": "公开预训练权重·实际用512点"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-t5-base",
+      "revision": "ad294eaacead15db499b740ea4122266dd2a81a2",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-T5-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-T5-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-T5-T96-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-XGBoost-Cov-DAY-v1",
+    "display_name": "PTSB-XGBoost-Cov-DAY-v1",
+    "architecture": "XGBoost-Cov",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "300 trees · depth 8 · full historical input",
+      "zh-CN": "300树·深8·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "xgboost",
+      "version": "3.0.5",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-XGBoost-Cov-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-XGBoost-Cov-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-XGBoost-Cov-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weather_features": [
+      "maxt",
+      "mint",
+      "t"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Maximum, minimum, and average temperature",
+      "zh-CN": "最高气温、最低气温、平均气温"
+    },
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-LightGBM-Cov-DAY-v1",
+    "display_name": "PTSB-LightGBM-Cov-DAY-v1",
+    "architecture": "LightGBM-Cov",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "300 trees · depth 8 · full historical input",
+      "zh-CN": "300树·深8·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "lightgbm",
+      "version": "3.3.5",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-LightGBM-Cov-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-LightGBM-Cov-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-LightGBM-Cov-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weather_features": [
+      "maxt",
+      "mint",
+      "t"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Maximum, minimum, and average temperature",
+      "zh-CN": "最高气温、最低气温、平均气温"
+    },
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-GBDT-Cov-DAY-v1",
+    "display_name": "PTSB-GBDT-Cov-DAY-v1",
+    "architecture": "GBDT-Cov",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "200 trees · depth 5 · full historical input",
+      "zh-CN": "200树·深5·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "scikit-learn",
+      "version": "1.7.2",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-GBDT-Cov-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-GBDT-Cov-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-GBDT-Cov-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weather_features": [
+      "maxt",
+      "mint",
+      "t"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Maximum, minimum, and average temperature",
+      "zh-CN": "最高气温、最低气温、平均气温"
+    },
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-ARIMA-DAY-v1",
+    "display_name": "PTSB-ARIMA-DAY-v1",
+    "architecture": "ARIMA",
+    "category": "statistical_model",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40",
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "Fixed order (2,1,2) · full historical input",
+      "zh-CN": "固定阶数(2,1,2)·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "statsmodels",
+      "version": "0.14.6",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-ARIMA-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-ARIMA-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-ARIMA-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Statistical model",
+      "zh-CN": "统计模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-2-DAY-v1",
+    "display_name": "Chronos-2",
+    "architecture": "Chronos-2",
+    "category": "time_series_foundation_model",
+    "parameter_count": "120M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 365 daily input values",
+      "zh-CN": "公开预训练权重·输入365天逐日值"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-2",
+      "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-2-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-2-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-2-DAY-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-Bolt-DAY-v1",
+    "display_name": "Chronos-Bolt",
+    "architecture": "Chronos-Bolt",
+    "category": "time_series_foundation_model",
+    "parameter_count": "205M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 365 daily input values",
+      "zh-CN": "公开预训练权重·输入365天逐日值"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-bolt-base",
+      "revision": "5d9f166d69f47aef3401367a7b842e78fe97b121",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-Bolt-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-Bolt-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-Bolt-DAY-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-T5-DAY-v1",
+    "display_name": "Chronos-T5",
+    "architecture": "Chronos-T5",
+    "category": "time_series_foundation_model",
+    "parameter_count": "200M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 365 daily input values",
+      "zh-CN": "公开预训练权重·输入365天逐日值"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-t5-base",
+      "revision": "ad294eaacead15db499b740ea4122266dd2a81a2",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-T5-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-T5-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-T5-DAY-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Prophet-T96-v1",
+    "display_name": "PTSB-Prophet-T96-v1",
+    "architecture": "Prophet",
+    "category": "statistical_model",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "Yearly/weekly/daily seasonality · full historical input (365 days × 96 points)",
+      "zh-CN": "年/周/日季节性·全量历史输入（365天×96点）"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "prophet",
+      "version": "1.5.0",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Prophet-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Prophet-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Prophet-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Statistical model",
+      "zh-CN": "统计模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-XGBoost-DAY-v1",
+    "display_name": "PTSB-XGBoost-DAY-v1",
+    "architecture": "XGBoost",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "300 trees · depth 8 · full historical input",
+      "zh-CN": "300树·深8·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "xgboost",
+      "version": "3.0.5",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-XGBoost-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-XGBoost-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-XGBoost-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-LightGBM-DAY-v1",
+    "display_name": "PTSB-LightGBM-DAY-v1",
+    "architecture": "LightGBM",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "300 trees · depth 8 · full historical input",
+      "zh-CN": "300树·深8·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "lightgbm",
+      "version": "3.3.5",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-LightGBM-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-LightGBM-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-LightGBM-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-GBDT-DAY-v1",
+    "display_name": "PTSB-GBDT-DAY-v1",
+    "architecture": "GBDT",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "200 trees · depth 5 · full historical input",
+      "zh-CN": "200树·深5·全量历史输入"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "scikit-learn",
+      "version": "1.7.2",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-GBDT-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-GBDT-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-GBDT-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-XGBoost-T96-v1",
+    "display_name": "PTSB-XGBoost-T96-v1",
+    "architecture": "XGBoost",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "300 trees · depth 8 · full historical input (365 days × 96 points)",
+      "zh-CN": "300树·深8·全量历史输入（365天×96点）"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "xgboost",
+      "version": "3.0.5",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-XGBoost-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-XGBoost-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-XGBoost-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-LightGBM-T96-v1",
+    "display_name": "PTSB-LightGBM-T96-v1",
+    "architecture": "LightGBM",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "300 trees · depth 8 · full historical input (365 days × 96 points)",
+      "zh-CN": "300树·深8·全量历史输入（365天×96点）"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "lightgbm",
+      "version": "3.3.5",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-LightGBM-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-LightGBM-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-LightGBM-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-GBDT-T96-v1",
+    "display_name": "PTSB-GBDT-T96-v1",
+    "architecture": "GBDT",
+    "category": "machine_learning",
+    "parameter_count": "—",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "online_fit",
+    "training_paradigm_label": {
+      "en": "Per-issue-date fitting",
+      "zh-CN": "逐期现场拟合"
+    },
+    "key_config": {
+      "en": "200 trees · depth 5 · full historical input (365 days × 96 points)",
+      "zh-CN": "200树·深5·全量历史输入（365天×96点）"
+    },
+    "implementation": {
+      "type": "online_fit",
+      "library": "scikit-learn",
+      "version": "1.7.2",
+      "weights_public": false
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-GBDT-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-GBDT-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-GBDT-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "category_label": {
+      "en": "Machine learning",
+      "zh-CN": "机器学习"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-LSTM-DAY-v1",
+    "display_name": "PTSB-LSTM-DAY-v1",
+    "architecture": "LSTM",
+    "category": "deep_time_series_network",
+    "parameter_count": "53K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 96 input points used",
+      "zh-CN": "轻量配置·实际用96点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      },
+      "source": "custom_pytorch",
+      "framework": "PyTorch"
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-LSTM-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-LSTM-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-LSTM-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 63,
+      "verified_file_count": 63,
+      "reference": "manifests/weights/PTSB-LSTM-DAY-v1.json"
+    },
+    "training_segments": [
+      {
+        "train_end": "20200101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20210101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20220101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20230101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20240101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-DLinear-DAY-v1",
+    "display_name": "PTSB-DLinear-DAY-v1",
+    "architecture": "DLinear",
+    "category": "deep_time_series_network",
+    "parameter_count": "7.8K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 96 input points used",
+      "zh-CN": "轻量配置·实际用96点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-DLinear-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-DLinear-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-DLinear-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 63,
+      "verified_file_count": 63,
+      "reference": "manifests/weights/PTSB-DLinear-DAY-v1.json"
+    },
+    "training_segments": [
+      {
+        "train_end": "20200101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20210101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20220101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20230101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20240101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TSMixer-DAY-v1",
+    "display_name": "PTSB-TSMixer-DAY-v1",
+    "architecture": "TSMixer",
+    "category": "deep_time_series_network",
+    "parameter_count": "29K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 96 input points used",
+      "zh-CN": "轻量配置·实际用96点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TSMixer-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-TSMixer-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TSMixer-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 63,
+      "verified_file_count": 63,
+      "reference": "manifests/weights/PTSB-TSMixer-DAY-v1.json"
+    },
+    "training_segments": [
+      {
+        "train_end": "20200101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20210101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20220101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20230101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20240101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TiDE-DAY-v1",
+    "display_name": "PTSB-TiDE-DAY-v1",
+    "architecture": "TiDE",
+    "category": "deep_time_series_network",
+    "parameter_count": "78K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 96 input points used",
+      "zh-CN": "轻量配置·实际用96点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TiDE-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-TiDE-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TiDE-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 63,
+      "verified_file_count": 63,
+      "reference": "manifests/weights/PTSB-TiDE-DAY-v1.json"
+    },
+    "training_segments": [
+      {
+        "train_end": "20200101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20210101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20220101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20230101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20240101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-PatchTST-DAY-v1",
+    "display_name": "PTSB-PatchTST-DAY-v1",
+    "architecture": "PatchTST",
+    "category": "deep_time_series_network",
+    "parameter_count": "419K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 96 input points used",
+      "zh-CN": "轻量配置·实际用96点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-PatchTST-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-PatchTST-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-PatchTST-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 63,
+      "verified_file_count": 63,
+      "reference": "manifests/weights/PTSB-PatchTST-DAY-v1.json"
+    },
+    "training_segments": [
+      {
+        "train_end": "20200101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20210101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20220101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20230101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20240101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-iTransformer-DAY-v1",
+    "display_name": "PTSB-iTransformer-DAY-v1",
+    "architecture": "iTransformer",
+    "category": "deep_time_series_network",
+    "parameter_count": "76K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 96 input points used",
+      "zh-CN": "轻量配置·实际用96点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-iTransformer-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-iTransformer-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-iTransformer-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 63,
+      "verified_file_count": 63,
+      "reference": "manifests/weights/PTSB-iTransformer-DAY-v1.json"
+    },
+    "training_segments": [
+      {
+        "train_end": "20200101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20210101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20220101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20230101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20240101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Autoformer-DAY-v1",
+    "display_name": "PTSB-Autoformer-DAY-v1",
+    "architecture": "Autoformer",
+    "category": "deep_time_series_network",
+    "parameter_count": "757K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 96 input points used",
+      "zh-CN": "轻量配置·实际用96点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Autoformer-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Autoformer-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Autoformer-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 63,
+      "verified_file_count": 63,
+      "reference": "manifests/weights/PTSB-Autoformer-DAY-v1.json"
+    },
+    "training_segments": [
+      {
+        "train_end": "20200101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20210101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20220101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20230101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20240101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TimesNet-DAY-v1",
+    "display_name": "PTSB-TimesNet-DAY-v1",
+    "architecture": "TimesNet",
+    "category": "deep_time_series_network",
+    "parameter_count": "9.7M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 96 input points used",
+      "zh-CN": "轻量配置·实际用96点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TimesNet-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-TimesNet-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TimesNet-DAY-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 63,
+      "verified_file_count": 63,
+      "reference": "manifests/weights/PTSB-TimesNet-DAY-v1.json"
+    },
+    "training_segments": [
+      {
+        "train_end": "20200101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20210101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20220101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20230101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20240101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 96,
+        "pred_len": 40,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-2-Cov-DAY-v1",
+    "display_name": "Chronos-2-Cov",
+    "architecture": "Chronos-2-Cov",
+    "category": "time_series_foundation_model",
+    "parameter_count": "120M",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 365 daily input values",
+      "zh-CN": "公开预训练权重·输入365天逐日值"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-2",
+      "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-2-Cov-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-2-Cov-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-2-Cov-DAY-v1.json",
+    "weights_disclosure": "public",
+    "weather_features": [
+      "maxt",
+      "mint",
+      "t"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Maximum, minimum, and average temperature",
+      "zh-CN": "最高气温、最低气温、平均气温"
+    },
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-2-Cov-T96-v1",
+    "display_name": "Chronos-2-Cov",
+    "architecture": "Chronos-2-Cov",
+    "category": "time_series_foundation_model",
+    "parameter_count": "120M",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 8,192 input points used",
+      "zh-CN": "公开预训练权重·实际用8192点"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-2",
+      "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-2-Cov-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-2-Cov-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-2-Cov-T96-v1.json",
+    "weights_disclosure": "public",
+    "weather_features": [
+      "t",
+      "maxt",
+      "mint",
+      "humidity",
+      "rainfall",
+      "wind"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed",
+      "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速"
+    },
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TimesFM-3.0-DAY-v1",
+    "display_name": "TimesFM-3.0",
+    "architecture": "TimesFM-3.0",
+    "category": "time_series_foundation_model",
+    "parameter_count": "330M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 365 daily input values",
+      "zh-CN": "公开预训练权重·输入365天逐日值"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/google/timesfm-3.0-pytorch",
+      "revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TimesFM-3.0-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-TimesFM-3.0-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TimesFM-3.0-DAY-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TimesFM-3.0-T96-v1",
+    "display_name": "TimesFM-3.0",
+    "architecture": "TimesFM-3.0",
+    "category": "time_series_foundation_model",
+    "parameter_count": "330M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 2,048 input points used",
+      "zh-CN": "公开预训练权重·实际用2048点"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/google/timesfm-3.0-pytorch",
+      "revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TimesFM-3.0-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-TimesFM-3.0-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TimesFM-3.0-T96-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-LSTM-T96-v1",
+    "display_name": "PTSB-LSTM-T96-v1",
+    "architecture": "LSTM",
+    "category": "deep_time_series_network",
+    "parameter_count": "57K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 336/672-point segment inputs",
+      "zh-CN": "轻量配置·分段输入336/672点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      },
+      "source": "custom_pytorch",
+      "framework": "PyTorch"
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-LSTM-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-LSTM-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-LSTM-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 27,
+      "verified_file_count": 27,
+      "reference": "manifests/weights/PTSB-LSTM-T96-v1.json",
+      "region_count": 9
+    },
+    "training_segments": [
+      {
+        "train_end": "20240101",
+        "seq_len": 336,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 336,
+        "pred_len": 96,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-DLinear-T96-v1",
+    "display_name": "PTSB-DLinear-T96-v1",
+    "architecture": "DLinear",
+    "category": "deep_time_series_network",
+    "parameter_count": "129K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 672 input points used",
+      "zh-CN": "轻量配置·实际用672点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-DLinear-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-DLinear-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-DLinear-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 27,
+      "verified_file_count": 27,
+      "reference": "manifests/weights/PTSB-DLinear-T96-v1.json",
+      "region_count": 9
+    },
+    "training_segments": [
+      {
+        "train_end": "20240101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TSMixer-T96-v1",
+    "display_name": "PTSB-TSMixer-T96-v1",
+    "architecture": "TSMixer",
+    "category": "deep_time_series_network",
+    "parameter_count": "238K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 672 input points used",
+      "zh-CN": "轻量配置·实际用672点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TSMixer-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-TSMixer-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TSMixer-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 27,
+      "verified_file_count": 27,
+      "reference": "manifests/weights/PTSB-TSMixer-T96-v1.json",
+      "region_count": 9
+    },
+    "training_segments": [
+      {
+        "train_end": "20240101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TiDE-T96-v1",
+    "display_name": "PTSB-TiDE-T96-v1",
+    "architecture": "TiDE",
+    "category": "deep_time_series_network",
+    "parameter_count": "382K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 672 input points used",
+      "zh-CN": "轻量配置·实际用672点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TiDE-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-TiDE-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TiDE-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 27,
+      "verified_file_count": 27,
+      "reference": "manifests/weights/PTSB-TiDE-T96-v1.json",
+      "region_count": 9
+    },
+    "training_segments": [
+      {
+        "train_end": "20240101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-PatchTST-T96-v1",
+    "display_name": "PTSB-PatchTST-T96-v1",
+    "architecture": "PatchTST",
+    "category": "deep_time_series_network",
+    "parameter_count": "904K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 672 input points used",
+      "zh-CN": "轻量配置·实际用672点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-PatchTST-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-PatchTST-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-PatchTST-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 27,
+      "verified_file_count": 27,
+      "reference": "manifests/weights/PTSB-PatchTST-T96-v1.json",
+      "region_count": 9
+    },
+    "training_segments": [
+      {
+        "train_end": "20240101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-iTransformer-T96-v1",
+    "display_name": "PTSB-iTransformer-T96-v1",
+    "architecture": "iTransformer",
+    "category": "deep_time_series_network",
+    "parameter_count": "116K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 672 input points used",
+      "zh-CN": "轻量配置·实际用672点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-iTransformer-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-iTransformer-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-iTransformer-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 27,
+      "verified_file_count": 27,
+      "reference": "manifests/weights/PTSB-iTransformer-T96-v1.json",
+      "region_count": 9
+    },
+    "training_segments": [
+      {
+        "train_end": "20240101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 672,
+        "pred_len": 96,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Autoformer-T96-v1",
+    "display_name": "PTSB-Autoformer-T96-v1",
+    "architecture": "Autoformer",
+    "category": "deep_time_series_network",
+    "parameter_count": "757K",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 336 input points used",
+      "zh-CN": "轻量配置·实际用336点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Autoformer-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Autoformer-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Autoformer-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 27,
+      "verified_file_count": 27,
+      "reference": "manifests/weights/PTSB-Autoformer-T96-v1.json",
+      "region_count": 9
+    },
+    "training_segments": [
+      {
+        "train_end": "20240101",
+        "seq_len": 336,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 336,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 336,
+        "pred_len": 96,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TimesNet-T96-v1",
+    "display_name": "PTSB-TimesNet-T96-v1",
+    "architecture": "TimesNet",
+    "category": "deep_time_series_network",
+    "parameter_count": "9.8M",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "segmented_rolling_retrain",
+    "training_paradigm_label": {
+      "en": "Segment-based rolling training",
+      "zh-CN": "分段滚动训练"
+    },
+    "key_config": {
+      "en": "Lightweight configuration · 336 input points used",
+      "zh-CN": "轻量配置·实际用336点"
+    },
+    "implementation": {
+      "type": "benchmark_trained",
+      "upstream": "https://github.com/thuml/Time-Series-Library",
+      "adapter": "ptsb_training_inference_adapter",
+      "weights_public": false,
+      "code_snapshot": "manifests/tslib-code-snapshot.json",
+      "code_snapshot_sha256": "36909ec9ec7ca0c41746db291c868211621e5a2a9e19aca652184e86c3fb935e",
+      "upstream_commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+      "adapter_snapshot_id": "PTSB-TSLIB-CODE-202612-v1",
+      "adapter_label": {
+        "en": "PTSBenchmark training and inference adaptation code",
+        "zh-CN": "PTSBenchmark内部训练与推理适配代码"
+      }
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TimesNet-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-TimesNet-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TimesNet-T96-v1.json",
+    "weights_disclosure": "controlled",
+    "weight_manifest": {
+      "expected_file_count": 27,
+      "verified_file_count": 27,
+      "reference": "manifests/weights/PTSB-TimesNet-T96-v1.json",
+      "region_count": 9
+    },
+    "training_segments": [
+      {
+        "train_end": "20240101",
+        "seq_len": 336,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20250101",
+        "seq_len": 336,
+        "pred_len": 96,
+        "status": "verified"
+      },
+      {
+        "train_end": "20260101",
+        "seq_len": 336,
+        "pred_len": 96,
+        "status": "verified"
+      }
+    ],
+    "category_label": {
+      "en": "Deep time series network",
+      "zh-CN": "深度时序网络"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TimesFM-3.0-Cov-T96-v1",
+    "display_name": "TimesFM-3.0-Cov",
+    "architecture": "TimesFM-3.0-Cov",
+    "category": "time_series_foundation_model",
+    "parameter_count": "330M",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 2,048 input points used",
+      "zh-CN": "公开预训练权重·实际用2048点"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/google/timesfm-3.0-pytorch",
+      "revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TimesFM-3.0-Cov-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-TimesFM-3.0-Cov-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TimesFM-3.0-Cov-T96-v1.json",
+    "weights_disclosure": "public",
+    "weather_features": [
+      "t",
+      "maxt",
+      "mint",
+      "humidity",
+      "rainfall",
+      "wind"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed",
+      "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速"
+    },
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-TimesFM-3.0-Cov-DAY-v1",
+    "display_name": "TimesFM-3.0-Cov",
+    "architecture": "TimesFM-3.0-Cov",
+    "category": "time_series_foundation_model",
+    "parameter_count": "330M",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 365 daily input values",
+      "zh-CN": "公开预训练权重·输入365天逐日值"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/google/timesfm-3.0-pytorch",
+      "revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-TimesFM-3.0-Cov-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-TimesFM-3.0-Cov-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-TimesFM-3.0-Cov-DAY-v1.json",
+    "weights_disclosure": "public",
+    "weather_features": [
+      "maxt",
+      "mint",
+      "t"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Maximum, minimum, and average temperature",
+      "zh-CN": "最高气温、最低气温、平均气温"
+    },
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-3-Large-T96-v1",
+    "display_name": "Chronos-3-Large",
+    "architecture": "Chronos-3-Large",
+    "category": "time_series_foundation_model",
+    "parameter_count": "1.5B",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 32,768 input points used",
+      "zh-CN": "公开预训练权重·实际用32768点"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-3-large",
+      "revision": "7145d9f8c5e26d06b13dd03a26cb3276e22be9f6",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-3-Large-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-3-Large-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-3-Large-T96-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-3-Large-Cov-T96-v1",
+    "display_name": "Chronos-3-Large-Cov",
+    "architecture": "Chronos-3-Large-Cov",
+    "category": "time_series_foundation_model",
+    "parameter_count": "1.5B",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_curve",
+    "tasks": [
+      "T+96"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 32,768 input points used",
+      "zh-CN": "公开预训练权重·实际用32768点"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-3-large",
+      "revision": "7145d9f8c5e26d06b13dd03a26cb3276e22be9f6",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-3-Large-Cov-T96-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-3-Large-Cov-T96-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-3-Large-Cov-T96-v1.json",
+    "weights_disclosure": "public",
+    "weather_features": [
+      "t",
+      "maxt",
+      "mint",
+      "humidity",
+      "rainfall",
+      "wind"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Average, maximum, and minimum temperature; humidity; rainfall; wind speed",
+      "zh-CN": "平均气温、最高气温、最低气温、湿度、降雨量、风速"
+    },
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-3-Large-DAY-v1",
+    "display_name": "Chronos-3-Large",
+    "architecture": "Chronos-3-Large",
+    "category": "time_series_foundation_model",
+    "parameter_count": "1.5B",
+    "covariate_mode": "none",
+    "covariates": "none",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 365 daily input values",
+      "zh-CN": "公开预训练权重·输入365天逐日值"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-3-large",
+      "revision": "7145d9f8c5e26d06b13dd03a26cb3276e22be9f6",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-3-Large-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-3-Large-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-3-Large-DAY-v1.json",
+    "weights_disclosure": "public",
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "None",
+      "zh-CN": "无"
+    }
+  },
+  {
+    "eval_version_id": "PTSB-Chronos-3-Large-Cov-DAY-v1",
+    "display_name": "Chronos-3-Large-Cov",
+    "architecture": "Chronos-3-Large-Cov",
+    "category": "time_series_foundation_model",
+    "parameter_count": "1.5B",
+    "covariate_mode": "weather",
+    "covariates": "weather_observed",
+    "data_form": "day_point",
+    "tasks": [
+      "D+7",
+      "D+40"
+    ],
+    "training_paradigm": "zero_shot",
+    "training_paradigm_label": {
+      "en": "Zero-shot inference",
+      "zh-CN": "零样本推理"
+    },
+    "key_config": {
+      "en": "Public pretrained weights · 365 daily input values",
+      "zh-CN": "公开预训练权重·输入365天逐日值"
+    },
+    "implementation": {
+      "type": "public_pretrained",
+      "repository": "https://huggingface.co/amazon/chronos-3-large",
+      "revision": "7145d9f8c5e26d06b13dd03a26cb3276e22be9f6",
+      "weights_public": true
+    },
+    "model_card": {
+      "en": "model_cards/PTSB-Chronos-3-Large-Cov-DAY-v1.md",
+      "zh-CN": "model_cards/PTSB-Chronos-3-Large-Cov-DAY-v1.zh-CN.md"
+    },
+    "config": "configs/PTSB-Chronos-3-Large-Cov-DAY-v1.json",
+    "weights_disclosure": "public",
+    "weather_features": [
+      "maxt",
+      "mint",
+      "t"
+    ],
+    "holiday_features": false,
+    "weather_feature_label": {
+      "en": "Maximum, minimum, and average temperature",
+      "zh-CN": "最高气温、最低气温、平均气温"
+    },
+    "category_label": {
+      "en": "Time series foundation model",
+      "zh-CN": "时序基础模型"
+    },
+    "covariates_label": {
+      "en": "Observed weather",
+      "zh-CN": "气象实况"
+    }
+  }
+]
